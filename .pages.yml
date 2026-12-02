@@ -1,0 +1,255 @@
+content:
+  - name: situs
+    label: Isi website
+    type: file
+    path: src/data/site.json
+    fields:
+      - name: situs
+        label: Identitas
+        type: object
+        fields:
+          - { name: nama, label: Nama lengkap, type: string }
+          - { name: namaPendek, label: Nama pendek, type: string }
+          - { name: namaLain, label: Nama lain, type: string }
+          - { name: yayasan, label: Nama yayasan, type: string }
+          - { name: tempat, label: Tempat, type: string }
+          - { name: judul, label: Judul halaman, type: string }
+          - { name: deskripsi, label: Deskripsi halaman, type: text }
+          - name: alamat
+            label: Alamat
+            type: object
+            fields:
+              - { name: baris1, label: Baris pertama, type: string }
+              - { name: baris2, label: Baris kedua, type: string }
+              - { name: baris3, label: Baris ketiga, type: string }
+          - { name: kota, label: Kota, type: string }
+          - { name: provinsi, label: Provinsi, type: string }
+          - { name: kodePos, label: Kode pos, type: string }
+          - { name: instagram, label: Alamat Instagram, type: string }
+          - { name: youtube, label: Alamat YouTube, type: string }
+
+      - name: nav
+        label: Navigasi
+        type: object
+        fields:
+          - { name: skip, label: Teks lewati ke konten, type: string }
+          - { name: menu, label: Label menu, type: string }
+          - { name: tutup, label: Label tutup menu, type: string }
+          - name: links
+            label: Tautan halaman
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Tautan, type: string }
+          - name: aksi
+            label: Tombol navigasi
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Tautan, type: string }
+
+      - name: hero
+        label: Beranda
+        type: object
+        fields:
+          - { name: judul, label: Judul, type: string }
+          - { name: sambutan, label: Kalimat sambutan, type: text }
+          - { name: arab, label: Kata Arab, type: string }
+          - { name: arabArti, label: Arti kata Arab, type: string }
+          - name: utama
+            label: Tombol utama
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Tautan, type: string }
+          - name: sekunder
+            label: Tautan kedua
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Tautan, type: string }
+          - name: catatan
+            label: Catatan pada foto
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: string }
+
+      - name: tentang
+        label: Tentang
+        type: object
+        fields:
+          - { name: judul, label: Judul bagian, type: string }
+          - { name: paragraf, label: Paragraf profil, type: text }
+          - name: fakta
+            label: Fakta singkat
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: nilai, label: Nilai, type: string }
+          - { name: prinsipJudul, label: Judul prinsip, type: string }
+          - name: prinsip
+            label: Prinsip
+            type: object
+            list: true
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+          - name: tujuan
+            label: Tujuan pendidikan
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: tag, label: Label status, type: string }
+              - { name: catatan, label: Catatan, type: text }
+              - { name: todo, label: Catatan internal, type: string }
+
+      - name: program
+        label: Program dan jadwal
+        type: object
+        fields:
+          - { name: judul, label: Judul bagian, type: string }
+          - { name: ringkas, label: Ringkasan, type: text }
+          - name: metode
+            label: Metode
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+          - name: daftar
+            label: Daftar program
+            type: object
+            list: true
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+          - name: mujahadah
+            label: Mujahadah
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+              - name: butir
+                label: Butir doa
+                type: string
+                list: true
+          - name: jadwal
+            label: Jadwal dan kelas
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - name: baris
+                label: Baris jadwal
+                type: object
+                list: true
+                fields:
+                  - { name: label, label: Label, type: string }
+                  - { name: nilai, label: Nilai, type: string }
+              - { name: catatan, label: Catatan, type: text }
+              - { name: todoJadwal, label: Catatan internal jadwal, type: string }
+              - { name: todoKelas, label: Catatan internal kelas, type: string }
+
+      - name: pendaftaran
+        label: Pendaftaran
+        type: object
+        fields:
+          - { name: judul, label: Judul bagian, type: string }
+          - { name: ringkas, label: Ringkasan, type: text }
+          - { name: status, label: Status pendaftaran, type: string }
+          - name: formulir
+            label: Formulir
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+              - { name: tombol, label: Label tombol, type: string }
+              - { name: catatan, label: Catatan tombol, type: string }
+              - { name: kosong, label: Teks isian menyusul, type: string }
+          - { name: langkahJudul, label: Judul langkah, type: string }
+          - name: langkah
+            label: Langkah menunggu
+            type: object
+            list: true
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: isi, label: Isi, type: text }
+              - { name: href, label: Tautan, type: string }
+              - { name: tautan, label: Label tautan, type: string }
+          - name: persyaratan
+            label: Persyaratan
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: catatan, label: Catatan, type: text }
+              - { name: todoPersyaratan, label: Catatan internal persyaratan, type: string }
+              - { name: todoSetelahKirim, label: Catatan internal setelah kirim, type: string }
+
+      - name: kontak
+        label: Kontak dan lokasi
+        type: object
+        fields:
+          - { name: judul, label: Judul bagian, type: string }
+          - { name: ringkas, label: Ringkasan, type: text }
+          - { name: alamatLabel, label: Label alamat, type: string }
+          - { name: saluranJudul, label: Judul saluran, type: string }
+          - name: saluran
+            label: Saluran resmi
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: nilai, label: Nama akun, type: string }
+              - { name: href, label: Tautan, type: string }
+              - { name: catatan, label: Catatan, type: string }
+          - name: jam
+            label: Jam layanan
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: tag, label: Label status, type: string }
+              - { name: catatan, label: Catatan, type: text }
+              - { name: todo, label: Catatan internal, type: string }
+          - name: peta
+            label: Peta
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: tag, label: Label status, type: string }
+              - { name: label, label: Label lokasi, type: string }
+              - { name: catatan, label: Catatan, type: text }
+              - { name: href, label: Tautan peta, type: string }
+              - { name: tautan, label: Label tautan peta, type: string }
+              - { name: todo, label: Catatan internal, type: string }
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: tutup, label: Kalimat penutup, type: text }
+          - { name: yayasan, label: Keterangan yayasan, type: text }
+          - { name: halamanJudul, label: Judul tautan halaman, type: string }
+          - { name: saluranJudul, label: Judul saluran, type: string }
+          - { name: kreditJudul, label: Judul kredit foto, type: string }
+          - name: kredit
+            label: Kredit foto
+            type: object
+            list: true
+            fields:
+              - { name: nama, label: Nama fotografer, type: string }
+              - { name: keterangan, label: Subjek foto, type: string }
+          - { name: kreditSumber, label: Teks sumber foto, type: string }
+
+      - name: foto
+        label: Teks alternatif foto
+        type: object
+        fields:
+          - { name: mushaf, label: Mushaf, type: text }
+          - { name: ruang, label: Interior masjid, type: text }
+          - { name: tasbih, label: Tasbih, type: text }
+          - { name: geometri, label: Geometri, type: text }
+
+settings:
+  content:
+    merge: true

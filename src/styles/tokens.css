@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-body: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem);
+  --text-display: clamp(2.75rem, 5.6vw + 0.75rem, 5.75rem);
+  --text-section: clamp(2rem, 2.4vw + 1rem, 3.25rem);
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+
+  --color-paper: oklch(96.6% 0.018 88);
+  --color-paper-2: oklch(93.4% 0.024 88);
+  --color-paper-3: oklch(89.6% 0.03 86);
+  --color-ink: oklch(23% 0.04 160);
+  --color-ink-2: oklch(31% 0.045 160);
+  --color-muted: oklch(45% 0.035 155);
+  --color-rule: oklch(85% 0.028 90);
+  --color-accent: oklch(79% 0.14 84);
+  --color-accent-deep: oklch(63% 0.115 78);
+  --color-accent-ink: oklch(23% 0.04 160);
+  --color-accent-2: oklch(38% 0.085 162);
+  --color-accent-3: oklch(61% 0.125 38);
+  --color-field: oklch(27% 0.055 162);
+  --color-field-2: oklch(22% 0.045 162);
+  --color-focus: oklch(42% 0.1 160);
+  --color-card: oklch(98.2% 0.012 90);
+  --color-edge: oklch(80% 0.05 84);
+  --color-fringe: oklch(99% 0.008 90);
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(48% 0.1 155);
+
+  --font-display: "Chillax", ui-rounded, ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-display);
+  --font-arabic: "Amiri", "Noto Naskh Arabic", serif;
+  --font-outlier: "Amiri", "Noto Naskh Arabic", serif;
+
+  --radius-card: 24px; --radius-stock: 16px; --radius-input: 14px; --radius-pill: 999px;
+  --rule-hair: 1px;
+  --control-h: 52px;
+  --shadow-card: 0 1px 2px oklch(23% 0.04 160 / 0.06), 0 12px 28px -14px oklch(23% 0.04 160 / 0.2);
+  --shadow-paper: drop-shadow(0 0 0.6px oklch(23% 0.04 160 / 0.3)) drop-shadow(1.5px 2.5px 1.5px oklch(23% 0.04 160 / 0.1)) drop-shadow(6px 14px 16px oklch(23% 0.04 160 / 0.14));
+  --tracking-display: -0.03em;
+  --display-weight: 600;
+
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px;
+  --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --nav-height: 76px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+  --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.3' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23f)' opacity='0.1'/%3E%3C/svg%3E");
+  --star-field: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Cg fill='none' stroke='%23f1e2b8' stroke-width='1' opacity='0.16'%3E%3Crect x='34' y='34' width='60' height='60'/%3E%3Crect x='34' y='34' width='60' height='60' transform='rotate(45 64 64)'/%3E%3Ccircle cx='64' cy='64' r='10'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (max-width: 60rem) {
+  :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; --nav-height: 68px; }
+}
+@media (max-width: 40rem) {
+  :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; }
+}

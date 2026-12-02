@@ -1,0 +1,444 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import site from "../data/site.json";
+import mushaf from "../assets/photos/mushaf.jpg";
+import mosque from "../assets/photos/mosque-interior.jpg";
+import beads from "../assets/photos/prayer-beads.jpg";
+import dome from "../assets/photos/geometric-dome.jpg";
+
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  name: site.situs.nama,
+  alternateName: site.situs.namaLain,
+  description: site.situs.deskripsi,
+  url: canonical,
+  sameAs: [site.situs.instagram],
+  parentOrganization: {
+    "@type": "Organization",
+    name: site.situs.yayasan,
+  },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.situs.alamat.baris1,
+    addressLocality: site.situs.kota,
+    addressRegion: site.situs.provinsi,
+    postalCode: site.situs.kodePos,
+    addressCountry: "ID",
+  },
+};
+---
+
+<Base title={site.situs.judul} description={site.situs.deskripsi}>
+  <a class="skip" href="#main">{site.nav.skip}</a>
+
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="#beranda" aria-label={site.situs.nama}>
+        <span class="brand-name">{site.situs.namaPendek}</span>
+        <span class="brand-place">{site.situs.tempat}</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi halaman">
+        <ul class="nav-list">
+          {
+            site.nav.links.map((link) => (
+              <li>
+                <a class="nav-link" href={link.href}>{link.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--small nav-cta" href={site.nav.aksi.href}>{site.nav.aksi.label}</a>
+
+      <details class="nav-menu">
+        <summary>
+          <span class="menu-open">{site.nav.menu}</span>
+          <span class="menu-close">{site.nav.tutup}</span>
+        </summary>
+        <div class="nav-panel">
+          <ul class="panel-list">
+            {
+              site.nav.links.map((link) => (
+                <li>
+                  <a class="panel-link" href={link.href}>{link.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+          <a class="btn btn--primary btn--small panel-cta" href={site.nav.aksi.href}>{site.nav.aksi.label}</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="beranda" class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">{site.hero.judul}</h1>
+          <p class="lead hero-lede">{site.hero.sambutan}</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href={site.hero.utama.href}>{site.hero.utama.label}</a>
+            <a class="link-quiet" href={site.hero.sekunder.href}>{site.hero.sekunder.label}</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-arch" aria-hidden="true"></div>
+          <div class="photo-wrap">
+            <div class="photo-card">
+              <Image
+                src={mushaf}
+                alt={site.foto.mushaf}
+                widths={[420, 620, 880]}
+                sizes="(max-width: 960px) 92vw, 440px"
+                loading="eager"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+          <div class="sticker">
+            <span class="sticker-arab" lang="ar" dir="rtl">{site.hero.arab}</span>
+            <span class="sticker-arti">{site.hero.arabArti}</span>
+          </div>
+          <div class="hero-note">
+            <strong>{site.hero.catatan.judul}</strong>
+            <span>{site.hero.catatan.isi}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="about" aria-labelledby="tentang-title">
+      <div class="shell chapter">
+        <div class="chapter-head">
+          <h2 class="section-title" id="tentang-title">{site.tentang.judul}</h2>
+        </div>
+        <div class="chapter-body">
+          <p>{site.tentang.paragraf}</p>
+
+          <dl class="fact-list">
+            {
+              site.tentang.fakta.map((row) => (
+                <div class="fact-row">
+                  <dt>{row.label}</dt>
+                  <dd>{row.nilai}</dd>
+                </div>
+              ))
+            }
+          </dl>
+
+          <div class="pending">
+            <div class="pending-head">
+              <h3>{site.tentang.tujuan.judul}</h3>
+              <span class="tag">{site.tentang.tujuan.tag}</span>
+            </div>
+            <p>{site.tentang.tujuan.catatan}</p>
+            <!-- TODO: tujuan pendidikan dari pengurus -->
+          </div>
+        </div>
+      </div>
+
+      <div class="shell principles">
+        <h3 class="group-title">{site.tentang.prinsipJudul}</h3>
+        <ul class="principles-list">
+          {
+            site.tentang.prinsip.map((item) => (
+              <li class="slip">
+                <h4>{item.judul}</h4>
+                <p>{item.isi}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section id="program" class="program" aria-labelledby="program-title">
+      <div class="shell">
+        <div class="program-head">
+          <h2 class="section-title" id="program-title">{site.program.judul}</h2>
+          <p class="lead">{site.program.ringkas}</p>
+        </div>
+
+        <div class="program-grid">
+          <div>
+            <ul class="program-list">
+              {
+                site.program.daftar.map((item) => (
+                  <li class="program-item">
+                    <h3>{item.judul}</h3>
+                    <p>{item.isi}</p>
+                  </li>
+                ))
+              }
+            </ul>
+
+            <div class="method-band">
+              <h3>{site.program.metode.judul}</h3>
+              <p>{site.program.metode.isi}</p>
+            </div>
+          </div>
+
+          <div class="photo-plate">
+            <Image
+              src={mosque}
+              alt={site.foto.ruang}
+              widths={[420, 680, 960]}
+              sizes="(max-width: 960px) 92vw, 480px"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="program-foot">
+          <div class="schedule">
+            <div class="schedule-head">
+              <h3>{site.program.jadwal.judul}</h3>
+            </div>
+            <dl class="schedule-rows">
+              {
+                site.program.jadwal.baris.map((row) => (
+                  <div class="schedule-row">
+                    <dt>{row.label}</dt>
+                    <dd>{row.nilai}</dd>
+                  </div>
+                ))
+              }
+            </dl>
+            <p class="schedule-note">{site.program.jadwal.catatan}</p>
+            <!-- TODO: jadwal kegiatan dari pengurus -->
+            <!-- TODO: kategori kelas dari pengurus -->
+          </div>
+
+          <div class="mujahadah">
+            <div class="mujahadah-media">
+              <Image
+                src={beads}
+                alt={site.foto.tasbih}
+                widths={[168, 336]}
+                sizes="168px"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <h3>{site.program.mujahadah.judul}</h3>
+              <p>{site.program.mujahadah.isi}</p>
+              <ul class="butir">
+                {site.program.mujahadah.butir.map((item) => <li>{item}</li>)}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pendaftaran" class="registration" aria-labelledby="pendaftaran-title">
+      <div class="shell reg-grid">
+        <div class="reg-copy">
+          <h2 class="section-title" id="pendaftaran-title">{site.pendaftaran.judul}</h2>
+          <p class="lead">{site.pendaftaran.ringkas}</p>
+
+          <h3 class="group-title">{site.pendaftaran.langkahJudul}</h3>
+          <ol class="steps">
+            {
+              site.pendaftaran.langkah.map((step) => (
+                <li class="step">
+                  <div>
+                    <h3>{step.judul}</h3>
+                    <p>
+                      {step.isi}
+                      {step.href && step.tautan && (
+                        <>
+                          {" "}
+                          <a href={step.href}>{step.tautan}</a>
+                        </>
+                      )}
+                    </p>
+                  </div>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+
+        <div class="reg-paper-wrap">
+          <div class="reg-paper">
+            <p class="status">{site.pendaftaran.status}</p>
+            <h3>{site.pendaftaran.formulir.judul}</h3>
+            <p>{site.pendaftaran.formulir.isi}</p>
+            <div class="form-blank">{site.pendaftaran.formulir.kosong}</div>
+            <!-- TODO: isi formulir pendaftaran dari pengurus -->
+            <button class="btn btn--primary btn--block nowrap" type="button" disabled aria-describedby="form-note">
+              {site.pendaftaran.formulir.tombol}
+            </button>
+            <p class="field-note" id="form-note">{site.pendaftaran.formulir.catatan}</p>
+
+            <div class="paper-divider" aria-hidden="true"></div>
+            <h3>{site.pendaftaran.persyaratan.judul}</h3>
+            <p class="paper-note">{site.pendaftaran.persyaratan.catatan}</p>
+            <!-- TODO: persyaratan pendaftaran dari pengurus -->
+            <!-- TODO: langkah setelah formulir dikirim -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="contact" aria-labelledby="kontak-title">
+      <div class="shell contact-grid">
+        <div class="contact-copy">
+          <h2 id="kontak-title">{site.kontak.judul}</h2>
+          <p class="lead">{site.kontak.ringkas}</p>
+
+          <h3 class="contact-label">{site.kontak.alamatLabel}</h3>
+          <address>
+            <span>{site.situs.alamat.baris1}</span>
+            <span>{site.situs.alamat.baris2}</span>
+            <span>{site.situs.alamat.baris3}</span>
+          </address>
+
+          <h3 class="contact-label">{site.kontak.saluranJudul}</h3>
+          <ul class="channels">
+            {
+              site.kontak.saluran.map((channel) => (
+                <li class="channel">
+                  <a href={channel.href} rel="noopener">
+                    <span>
+                      <span class="channel-name">{channel.label}</span>
+                      <span class="channel-value">{channel.nilai}</span>
+                    </span>
+                    <span class="channel-note">{channel.catatan}</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+
+          <div class="pending pending--small">
+            <div class="pending-head">
+              <h3>{site.kontak.jam.judul}</h3>
+              <span class="tag">{site.kontak.jam.tag}</span>
+            </div>
+            <p>{site.kontak.jam.catatan}</p>
+            <!-- TODO: jam layanan dari pengurus -->
+          </div>
+        </div>
+
+        <figure class="map-figure">
+          <div class="map-plate" aria-hidden="true">
+            <Image
+              src={dome}
+              alt=""
+              class="map-photo"
+              widths={[480, 800, 1100]}
+              sizes="(max-width: 960px) 92vw, 528px"
+              loading="lazy"
+            />
+            <span class="map-pin"></span>
+          </div>
+          <figcaption class="map-caption">
+            <h3>{site.kontak.peta.judul}</h3>
+            <span class="tag">{site.kontak.peta.tag}</span>
+            <strong>{site.kontak.peta.label}</strong>
+            <p>{site.kontak.peta.catatan}</p>
+            {
+              site.kontak.peta.href && (
+                <a class="link-quiet" href={site.kontak.peta.href} rel="noopener">
+                  {site.kontak.peta.tautan}
+                </a>
+              )
+            }
+          </figcaption>
+          <!-- TODO: peta atau tautan lokasi dari pengurus -->
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#beranda" aria-label={site.situs.nama}>
+            <span class="brand-name">{site.situs.namaPendek}</span>
+            <span class="brand-place">{site.situs.tempat}</span>
+          </a>
+          <p class="footer-close">{site.footer.tutup}</p>
+          <p class="footer-yayasan">{site.footer.yayasan}</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">{site.footer.halamanJudul}</h3>
+          <ul class="footer-links">
+            {
+              site.nav.links.map((link) => (
+                <li><a href={link.href}>{link.label}</a></li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">{site.footer.saluranJudul}</h3>
+          <ul class="footer-links">
+            {
+              site.kontak.saluran.map((channel) => (
+                <li><a href={channel.href} rel="noopener">{channel.label}</a></li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-credits">
+        <h3>{site.footer.kreditJudul}</h3>
+        <div>
+          <ul class="credit-list">
+            {
+              site.footer.kredit.map((credit) => (
+                <li><span>{credit.nama}</span>, {credit.keterangan}</li>
+              ))
+            }
+          </ul>
+          <p class="credit-source">
+            <a href="https://unsplash.com/license" rel="noopener">{site.footer.kreditSumber}</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <script>
+    const menu = document.querySelector(".nav-menu");
+    if (menu instanceof HTMLDetailsElement) {
+      menu.addEventListener("click", (event) => {
+        const target = event.target;
+        if (target instanceof Element && target.closest("a")) menu.open = false;
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menu.open) {
+          menu.open = false;
+          menu.querySelector("summary")?.focus();
+        }
+      });
+    }
+  </script>
+</Base>
+
+<style>
+  .section-title {
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+  .nowrap {
+    white-space: nowrap;
+  }
+</style>
