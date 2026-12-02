@@ -1,0 +1,653 @@
+[
+  {
+    "key": "situs.nama",
+    "bagian": "Identitas",
+    "pertanyaan": "Nama lengkap TPQ",
+    "catatan": "Tampil di judul dan menu",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.namaPendek",
+    "bagian": "Identitas",
+    "pertanyaan": "Nama pendek untuk menu",
+    "catatan": "Cukup dua sampai tiga kata",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.tempat",
+    "bagian": "Identitas",
+    "pertanyaan": "Kampung dan kecamatan TPQ",
+    "catatan": "Contoh: Kramas, Tembalang",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.judul",
+    "bagian": "Identitas",
+    "pertanyaan": "Judul situs di Google",
+    "catatan": "Muncul di tab dan hasil pencarian",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.deskripsi",
+    "bagian": "Identitas",
+    "pertanyaan": "Ringkasan situs untuk Google",
+    "catatan": "Satu atau dua kalimat",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.alamat.baris1",
+    "bagian": "Identitas",
+    "pertanyaan": "Alamat baris pertama",
+    "catatan": "Nama jalan dan nomor",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.alamat.baris2",
+    "bagian": "Identitas",
+    "pertanyaan": "Alamat baris kedua",
+    "catatan": "Kampung dan kecamatan",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.alamat.baris3",
+    "bagian": "Identitas",
+    "pertanyaan": "Alamat baris ketiga",
+    "catatan": "Kota, provinsi, kode pos",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.instagram",
+    "bagian": "Identitas",
+    "pertanyaan": "Tautan Instagram TPQ",
+    "catatan": "Diawali https://, tanpa spasi",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.youtube",
+    "bagian": "Identitas",
+    "pertanyaan": "Tautan YouTube TPQ",
+    "catatan": "Diawali https://, tanpa spasi",
+    "tipe": "string"
+  },
+  {
+    "key": "situs.yayasan",
+    "bagian": "Identitas",
+    "pertanyaan": "Nama yayasan penyelenggara",
+    "catatan": "Tertulis juga di footer",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.judul",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Judul besar halaman depan",
+    "catatan": "Kalimat pembuka, paling menonjol",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.sambutan",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Kalimat penjelas di bawah judul",
+    "catatan": "Cukup satu kalimat",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.arab",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Tulisan Arab di halaman depan",
+    "catatan": "Satu kata Arab",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.arabArti",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Arti tulisan Arab itu",
+    "catatan": "Terjemahan singkat",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.utama.label",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Tulisan tombol utama",
+    "catatan": "Tombol paling mencolok",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.sekunder.label",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Tulisan tombol kedua",
+    "catatan": "Tombol di sebelah utama",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.catatan.judul",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Judul kotak kecil di bawah",
+    "catatan": "Satu atau dua kata",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.catatan.isi",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Isi kotak kecil di bawah",
+    "catatan": "Penjelasan singkat judul kotak",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.fakta[0].nilai",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Isi keterangan singkat nomor 1",
+    "catatan": "Keterangan pendek di bawah tombol",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.fakta[1].nilai",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Isi keterangan singkat nomor 2",
+    "catatan": "Keterangan pendek di bawah tombol",
+    "tipe": "string"
+  },
+  {
+    "key": "hero.fakta[2].nilai",
+    "bagian": "Halaman Depan",
+    "pertanyaan": "Isi keterangan singkat nomor 3",
+    "catatan": "Keterangan pendek di bawah tombol",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.judul",
+    "bagian": "Tentang",
+    "pertanyaan": "Judul bagian Tentang",
+    "catatan": "Nama bagian di halaman",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.paragraf",
+    "bagian": "Tentang",
+    "pertanyaan": "Paragraf penjelasan TPQ",
+    "catatan": "Dua sampai tiga kalimat",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.fakta[0].nilai",
+    "bagian": "Tentang",
+    "pertanyaan": "Isi keterangan tentang nomor 1",
+    "catatan": "Keterangan singkat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.fakta[1].nilai",
+    "bagian": "Tentang",
+    "pertanyaan": "Isi keterangan tentang nomor 2",
+    "catatan": "Keterangan singkat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.fakta[2].nilai",
+    "bagian": "Tentang",
+    "pertanyaan": "Isi keterangan tentang nomor 3",
+    "catatan": "Keterangan singkat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.fakta[3].nilai",
+    "bagian": "Tentang",
+    "pertanyaan": "Isi keterangan tentang nomor 4",
+    "catatan": "Keterangan singkat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[0].judul",
+    "bagian": "Tentang",
+    "pertanyaan": "Judul prinsip nomor 1",
+    "catatan": "Nilai yang dijaga TPQ",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[0].isi",
+    "bagian": "Tentang",
+    "pertanyaan": "Penjelasan prinsip nomor 1",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[1].judul",
+    "bagian": "Tentang",
+    "pertanyaan": "Judul prinsip nomor 2",
+    "catatan": "Nilai yang dijaga TPQ",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[1].isi",
+    "bagian": "Tentang",
+    "pertanyaan": "Penjelasan prinsip nomor 2",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[2].judul",
+    "bagian": "Tentang",
+    "pertanyaan": "Judul prinsip nomor 3",
+    "catatan": "Nilai yang dijaga TPQ",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.prinsip[2].isi",
+    "bagian": "Tentang",
+    "pertanyaan": "Penjelasan prinsip nomor 3",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "tentang.tujuan.catatan",
+    "bagian": "Tentang",
+    "pertanyaan": "Keterangan tujuan pendidikan",
+    "catatan": "Tulis menyusul bila belum ada",
+    "tipe": "string"
+  },
+  {
+    "key": "program.judul",
+    "bagian": "Program",
+    "pertanyaan": "Judul bagian Program",
+    "catatan": "Nama bagian di halaman",
+    "tipe": "string"
+  },
+  {
+    "key": "program.ringkas",
+    "bagian": "Program",
+    "pertanyaan": "Ringkasan isi program",
+    "catatan": "Satu kalimat pengantar",
+    "tipe": "string"
+  },
+  {
+    "key": "program.metode.isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan metode belajar",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[0].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama program nomor 1",
+    "catatan": "Kegiatan yang tersedia",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[0].isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan program nomor 1",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[1].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama program nomor 2",
+    "catatan": "Kegiatan yang tersedia",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[1].isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan program nomor 2",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[2].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama program nomor 3",
+    "catatan": "Kegiatan yang tersedia",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[2].isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan program nomor 3",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[3].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama program nomor 4",
+    "catatan": "Kegiatan yang tersedia",
+    "tipe": "string"
+  },
+  {
+    "key": "program.daftar[3].isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan program nomor 4",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.mujahadah.isi",
+    "bagian": "Program",
+    "pertanyaan": "Penjelasan kegiatan mujahadah",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.jadwal.baris[0].nilai",
+    "bagian": "Program",
+    "pertanyaan": "Isi jadwal nomor 1",
+    "catatan": "Tulis belum ditetapkan bila kosong",
+    "tipe": "string"
+  },
+  {
+    "key": "program.jadwal.baris[1].nilai",
+    "bagian": "Program",
+    "pertanyaan": "Isi jadwal nomor 2",
+    "catatan": "Tulis belum ditetapkan bila kosong",
+    "tipe": "string"
+  },
+  {
+    "key": "program.jadwal.catatan",
+    "bagian": "Program",
+    "pertanyaan": "Catatan di bawah jadwal",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.judul",
+    "bagian": "Program",
+    "pertanyaan": "Judul bagian dokumentasi",
+    "catatan": "Nama bagian di halaman",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.ringkas",
+    "bagian": "Program",
+    "pertanyaan": "Ringkasan dokumentasi",
+    "catatan": "Satu kalimat pengantar",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[0].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 1",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[1].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 2",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[2].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 3",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[3].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 4",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[4].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 5",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[5].judul",
+    "bagian": "Program",
+    "pertanyaan": "Nama video nomor 6",
+    "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.judul",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Judul bagian Pendaftaran",
+    "catatan": "Nama bagian di halaman",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.ringkas",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Ringkasan pendaftaran",
+    "catatan": "Satu kalimat pengantar",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.status",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Status pendaftaran",
+    "catatan": "Contoh: Segera dibuka",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.formulir.isi",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Keterangan formulir pendaftaran",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.formulir.tombol",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Tulisan tombol formulir",
+    "catatan": "Cukup dua sampai tiga kata",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[0].judul",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Judul langkah nomor 1",
+    "catatan": "Langkah yang bisa dilakukan",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[0].isi",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Penjelasan langkah nomor 1",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[1].judul",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Judul langkah nomor 2",
+    "catatan": "Langkah yang bisa dilakukan",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[1].isi",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Penjelasan langkah nomor 2",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[2].judul",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Judul langkah nomor 3",
+    "catatan": "Langkah yang bisa dilakukan",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.langkah[2].isi",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Penjelasan langkah nomor 3",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.persyaratan.catatan",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Catatan persyaratan",
+    "catatan": "Tulis menyusul bila belum ada",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[0].tanya",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Pertanyaan wali santri nomor 1",
+    "catatan": "Pertanyaan yang sering muncul",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[0].jawab",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Jawaban pertanyaan nomor 1",
+    "catatan": "Jawaban singkat dan jelas",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[1].tanya",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Pertanyaan wali santri nomor 2",
+    "catatan": "Pertanyaan yang sering muncul",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[1].jawab",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Jawaban pertanyaan nomor 2",
+    "catatan": "Jawaban singkat dan jelas",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[2].tanya",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Pertanyaan wali santri nomor 3",
+    "catatan": "Pertanyaan yang sering muncul",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[2].jawab",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Jawaban pertanyaan nomor 3",
+    "catatan": "Jawaban singkat dan jelas",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[3].tanya",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Pertanyaan wali santri nomor 4",
+    "catatan": "Pertanyaan yang sering muncul",
+    "tipe": "string"
+  },
+  {
+    "key": "pendaftaran.tanya.daftar[3].jawab",
+    "bagian": "Pendaftaran",
+    "pertanyaan": "Jawaban pertanyaan nomor 4",
+    "catatan": "Jawaban singkat dan jelas",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.judul",
+    "bagian": "Kontak",
+    "pertanyaan": "Judul bagian Kontak",
+    "catatan": "Nama bagian di halaman",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.ringkas",
+    "bagian": "Kontak",
+    "pertanyaan": "Ringkasan kontak",
+    "catatan": "Satu kalimat pengantar",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.saluran[0].nilai",
+    "bagian": "Kontak",
+    "pertanyaan": "Isi saluran kontak nomor 1",
+    "catatan": "Nama akun atau kanal",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.saluran[0].catatan",
+    "bagian": "Kontak",
+    "pertanyaan": "Keterangan saluran nomor 1",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.saluran[1].nilai",
+    "bagian": "Kontak",
+    "pertanyaan": "Isi saluran kontak nomor 2",
+    "catatan": "Nama akun atau kanal",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.saluran[1].catatan",
+    "bagian": "Kontak",
+    "pertanyaan": "Keterangan saluran nomor 2",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.jam.catatan",
+    "bagian": "Kontak",
+    "pertanyaan": "Keterangan jam layanan",
+    "catatan": "Satu atau dua kalimat",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.peta.label",
+    "bagian": "Kontak",
+    "pertanyaan": "Teks alamat di peta",
+    "catatan": "Alamat singkat pada peta",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.peta.catatan",
+    "bagian": "Kontak",
+    "pertanyaan": "Keterangan di bawah peta",
+    "catatan": "Satu kalimat saja",
+    "tipe": "string"
+  },
+  {
+    "key": "kontak.aksi.label",
+    "bagian": "Kontak",
+    "pertanyaan": "Tulisan tombol kontak",
+    "catatan": "Cukup dua sampai tiga kata",
+    "tipe": "string"
+  },
+  {
+    "key": "footer.tutup",
+    "bagian": "Footer",
+    "pertanyaan": "Kalimat penutup di footer",
+    "catatan": "Satu kalimat singkat",
+    "tipe": "string"
+  },
+  {
+    "key": "footer.yayasan",
+    "bagian": "Footer",
+    "pertanyaan": "Kalimat penyelenggara di footer",
+    "catatan": "Nama yayasan penyelenggara",
+    "tipe": "string"
+  },
+  {
+    "key": "foto.mushaf",
+    "bagian": "Foto",
+    "pertanyaan": "Keterangan foto mushaf",
+    "catatan": "Dibaca pembaca layar",
+    "tipe": "string"
+  },
+  {
+    "key": "foto.ruang",
+    "bagian": "Foto",
+    "pertanyaan": "Keterangan foto ruang",
+    "catatan": "Dibaca pembaca layar",
+    "tipe": "string"
+  },
+  {
+    "key": "foto.tasbih",
+    "bagian": "Foto",
+    "pertanyaan": "Keterangan foto tasbih",
+    "catatan": "Dibaca pembaca layar",
+    "tipe": "string"
+  }
+]

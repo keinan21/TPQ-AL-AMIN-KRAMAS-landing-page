@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
 
 permissions:
   contents: read
@@ -28,6 +30,13 @@ jobs:
 
       - name: Install dependencies
         run: bun install --frozen-lockfile
+
+      - name: Sync content from Google Sheets
+        if: ${{ vars.SHEET_TEKS_CSV != '' || vars.SHEET_FOTO_CSV != '' }}
+        run: bun scripts/sync-content.mjs
+        env:
+          SHEET_TEKS_CSV: ${{ vars.SHEET_TEKS_CSV }}
+          SHEET_FOTO_CSV: ${{ vars.SHEET_FOTO_CSV }}
 
       - name: Work out the Pages base path
         id: base

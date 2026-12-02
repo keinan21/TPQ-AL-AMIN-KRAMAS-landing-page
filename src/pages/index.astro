@@ -3,8 +3,8 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
 import mushaf from "../assets/photos/mushaf.jpg";
-import mosque from "../assets/photos/mosque-interior.jpg";
-import beads from "../assets/photos/prayer-beads.jpg";
+import ruang from "../assets/photos/ruang.jpg";
+import tasbih from "../assets/photos/tasbih.jpg";
 
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 
@@ -198,7 +198,7 @@ const jsonLd = {
 
           <div class="photo-plate">
             <Image
-              src={mosque}
+              src={ruang}
               alt={site.foto.ruang}
               widths={[420, 680, 960]}
               sizes="(max-width: 960px) 92vw, 480px"
@@ -230,7 +230,7 @@ const jsonLd = {
           <div class="mujahadah">
             <div class="mujahadah-media">
               <Image
-                src={beads}
+                src={tasbih}
                 alt={site.foto.tasbih}
                 widths={[168, 336]}
                 sizes="168px"

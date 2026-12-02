@@ -26,6 +26,23 @@ Hasil ada di `dist/`. Pratinjau hasil build dengan `bun run preview`.
 Semua kalimat, label, alamat, tautan, dan teks alternatif foto ada di
 `src/data/site.json`. Jangan menyalin teks ke dalam template.
 
+### Lewat Google Sheets (tanpa akun GitHub)
+
+Pengurus dapat mengubah teks dan foto langsung dari Google Sheet. Website
+memeriksa Sheet setiap 30 menit lewat `.github/workflows/deploy.yml`, lalu
+memperbarui `src/data/site.json` dan `src/assets/photos/` saat build.
+
+Panduan langkah demi langkah ada di
+[`docs/panduan-pengurus.md`](docs/panduan-pengurus.md). Isi awal Sheet diambil
+dari `content/seed-teks.csv` dan `content/seed-foto.csv`, sedangkan daftar teks
+yang dapat disunting ada di `content/schema.json`. Untuk mencoba secara lokal:
+
+```bash
+SHEET_TEKS_CSV=/tmp/teks.csv SHEET_FOTO_CSV=/tmp/foto.csv bun scripts/sync-content.mjs
+```
+
+### Lewat Pages CMS
+
 Lewat Pages CMS, isi formulirnya mengikuti `.pages.yml`. Setelah tersambung,
 setiap perubahan tersimpan sebagai commit di branch `main` dan memicu deploy.
 
