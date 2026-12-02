@@ -5,7 +5,6 @@ import site from "../data/site.json";
 import mushaf from "../assets/photos/mushaf.jpg";
 import mosque from "../assets/photos/mosque-interior.jpg";
 import beads from "../assets/photos/prayer-beads.jpg";
-import dome from "../assets/photos/geometric-dome.jpg";
 
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 
@@ -236,6 +235,24 @@ const jsonLd = {
             </div>
           </div>
         </div>
+
+        <div class="doc-block">
+          <div class="doc-head">
+            <h3>{site.program.dokumentasi.judul}</h3>
+            <p>{site.program.dokumentasi.ringkas}</p>
+          </div>
+          <ul class="doc-list">
+            {
+              site.program.dokumentasi.daftar.map((item) => (
+                <li>
+                  <a href={item.href} target="_blank" rel="noopener">
+                    {item.judul}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -331,16 +348,13 @@ const jsonLd = {
         </div>
 
         <figure class="map-figure">
-          <div class="map-plate" aria-hidden="true">
-            <Image
-              src={dome}
-              alt=""
-              class="map-photo"
-              widths={[480, 800, 1100]}
-              sizes="(max-width: 960px) 92vw, 528px"
+          <div class="map-frame">
+            <iframe
+              src={site.kontak.peta.embed}
+              title={site.kontak.peta.judul}
               loading="lazy"
-            />
-            <span class="map-pin"></span>
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
           </div>
           <figcaption class="map-caption">
             <h3>{site.kontak.peta.judul}</h3>
@@ -349,13 +363,19 @@ const jsonLd = {
             <p>{site.kontak.peta.catatan}</p>
             {
               site.kontak.peta.href && (
-                <a class="link-quiet" href={site.kontak.peta.href} rel="noopener">
+                <a class="link-quiet" href={site.kontak.peta.href} target="_blank" rel="noopener">
                   {site.kontak.peta.tautan}
                 </a>
               )
             }
           </figcaption>
-          <!-- TODO: peta atau tautan lokasi dari pengurus -->
+          <noscript>
+            <p class="map-noscript">
+              <a class="link-quiet" href={site.kontak.peta.href} target="_blank" rel="noopener">
+                {site.kontak.peta.tautan}
+              </a>
+            </p>
+          </noscript>
         </figure>
       </div>
     </section>
@@ -396,21 +416,6 @@ const jsonLd = {
         </div>
       </div>
 
-      <div class="footer-credits">
-        <h3>{site.footer.kreditJudul}</h3>
-        <div>
-          <ul class="credit-list">
-            {
-              site.footer.kredit.map((credit) => (
-                <li><span>{credit.nama}</span>, {credit.keterangan}</li>
-              ))
-            }
-          </ul>
-          <p class="credit-source">
-            <a href="https://unsplash.com/license" rel="noopener">{site.footer.kreditSumber}</a>
-          </p>
-        </div>
-      </div>
     </div>
   </footer>
 

@@ -150,6 +150,19 @@ content:
               - { name: catatan, label: Catatan, type: text }
               - { name: todoJadwal, label: Catatan internal jadwal, type: string }
               - { name: todoKelas, label: Catatan internal kelas, type: string }
+          - name: dokumentasi
+            label: Dokumentasi kegiatan
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - { name: ringkas, label: Ringkasan, type: text }
+              - name: daftar
+                label: Daftar putar YouTube
+                type: object
+                list: true
+                fields:
+                  - { name: judul, label: Judul daftar putar, type: string }
+                  - { name: href, label: Tautan, type: string }
 
       - name: pendaftaran
         label: Pendaftaran
@@ -221,6 +234,7 @@ content:
               - { name: catatan, label: Catatan, type: text }
               - { name: href, label: Tautan peta, type: string }
               - { name: tautan, label: Label tautan peta, type: string }
+              - { name: embed, label: Tautan sematan peta (embed), type: string }
               - { name: todo, label: Catatan internal, type: string }
 
       - name: footer
@@ -231,15 +245,6 @@ content:
           - { name: yayasan, label: Keterangan yayasan, type: text }
           - { name: halamanJudul, label: Judul tautan halaman, type: string }
           - { name: saluranJudul, label: Judul saluran, type: string }
-          - { name: kreditJudul, label: Judul kredit foto, type: string }
-          - name: kredit
-            label: Kredit foto
-            type: object
-            list: true
-            fields:
-              - { name: nama, label: Nama fotografer, type: string }
-              - { name: keterangan, label: Subjek foto, type: string }
-          - { name: kreditSumber, label: Teks sumber foto, type: string }
 
       - name: foto
         label: Teks alternatif foto
@@ -248,7 +253,6 @@ content:
           - { name: mushaf, label: Mushaf, type: text }
           - { name: ruang, label: Interior masjid, type: text }
           - { name: tasbih, label: Tasbih, type: text }
-          - { name: geometri, label: Geometri, type: text }
 
 settings:
   content:

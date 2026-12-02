@@ -11,7 +11,7 @@
       "baris3": "Kota Semarang, Jawa Tengah 50278"
     },
     "instagram": "https://www.instagram.com/tpqalaminkramasofficial/",
-    "youtube": "https://www.youtube.com/results?search_query=TPQ%20Al%20Amin%20Kramas%20Official",
+    "youtube": "https://www.youtube.com/@tpqalaminkramasofficial5070",
     "namaLain": "LPQ Al Amin Kramas",
     "yayasan": "Yayasan Bustanul Ulum Al Mubarak Kramas",
     "kota": "Semarang",
@@ -155,6 +155,36 @@
       "catatan": "Pengurus ada di TPQ.",
       "todoJadwal": "jadwal kegiatan dari pengurus",
       "todoKelas": "kategori kelas dari pengurus"
+    },
+    "dokumentasi": {
+      "judul": "Dokumentasi kegiatan",
+      "ringkas": "Rekaman kegiatan dan kajian di YouTube TPQ.",
+      "daftar": [
+        {
+          "judul": "Ujian Bersama Badko Semarang",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3bnOhapbgO89U_ufTTJJYQ"
+        },
+        {
+          "judul": "Kegiatan Santri TPQ",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3_F5w5Vvzfxzihi8iTvp2Z"
+        },
+        {
+          "judul": "Prestasi TPQ Al Amin",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3sbmmG4QECBFRRKnQv9OVP"
+        },
+        {
+          "judul": "Kajian Islam",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK12y0-d0m4ABtr0o3cww5XI"
+        },
+        {
+          "judul": "Amalan Salafus Shaleh Dalam Setahun",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK1wOiF6RIhQMJyvL_b6eJ77"
+        },
+        {
+          "judul": "Kitab Syair Alala",
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK09UruYcGrDTj7u8dJrsb3K"
+        }
+      ]
     }
   },
   "pendaftaran": {
@@ -211,8 +241,8 @@
       {
         "label": "YouTube",
         "nilai": "TPQ Al Amin Kramas Official",
-        "href": "https://www.youtube.com/results?search_query=TPQ%20Al%20Amin%20Kramas%20Official",
-        "catatan": "Cari kanal di YouTube"
+        "href": "https://www.youtube.com/@tpqalaminkramasofficial5070",
+        "catatan": "Kanal YouTube resmi"
       }
     ],
     "jam": {
@@ -223,44 +253,24 @@
     },
     "peta": {
       "judul": "Peta lokasi",
-      "tag": "Belum tersedia",
-      "label": "Kramas, Tembalang",
-      "catatan": "Peta akan ditambahkan pengurus. Sementara itu, gunakan alamat lengkap di samping.",
-      "todo": "peta atau tautan lokasi dari pengurus",
-      "href": "",
-      "tautan": "Buka peta"
+      "tag": "Kramas, Tembalang",
+      "label": "Jl. Mulawarman Utara II No.36",
+      "catatan": "Peta dari Google Maps.",
+      "href": "https://www.google.com/maps/place/Yayasan+Bustanul+Ulum+Al+Mubarak+Kramas+%2FTPQ+AL+AMIN,+Jl.+Mulawarman+Utara+II+No.36,+Kramas,+Kec.+Tembalang,+Kota+Semarang,+Jawa+Tengah+50278/data=!4m2!3m1!1s0x2e708f003f731c01:0x305bc2ae825946a4",
+      "tautan": "Buka di Google Maps",
+      "embed": "https://maps.google.com/maps?q=Yayasan%20Bustanul%20Ulum%20Al%20Mubarak%20Kramas%20%2F%20TPQ%20Al%20Amin%2C%20Jl.%20Mulawarman%20Utara%20II%20No.36%2C%20Kramas%2C%20Kec.%20Tembalang%2C%20Kota%20Semarang%2C%20Jawa%20Tengah%2050278&z=17&output=embed",
+      "todo": ""
     }
   },
   "footer": {
     "tutup": "Pelan-pelan, satu huruf demi satu huruf.",
     "yayasan": "Diselenggarakan oleh Yayasan Bustanul Ulum Al Mubarak Kramas.",
     "halamanJudul": "Halaman",
-    "saluranJudul": "Saluran",
-    "kreditJudul": "Foto",
-    "kredit": [
-      {
-        "nama": "Aoun Abbas",
-        "keterangan": "Mushaf"
-      },
-      {
-        "nama": "Mosquegrapher",
-        "keterangan": "Interior masjid"
-      },
-      {
-        "nama": "Ali Burhan",
-        "keterangan": "Tasbih"
-      },
-      {
-        "nama": "Shayan Ghiasvand",
-        "keterangan": "Geometri"
-      }
-    ],
-    "kreditSumber": "Foto dari Unsplash."
+    "saluranJudul": "Saluran"
   },
   "foto": {
     "mushaf": "Mushaf Al-Qur’an bersampul hijau berhias emas di atas rehal kayu, dengan latar karpet bermotif geometris.",
     "ruang": "Interior masjid dengan lampu kuning besar dan rak kitab di tiga lengkung dinding.",
-    "tasbih": "Mushaf terbuka dengan tasbih kayu di atas kain hijau.",
-    "geometri": "Lengkung dan panel geometris pada interior masjid, dengan cahaya hangat di sela ukiran."
+    "tasbih": "Mushaf terbuka dengan tasbih kayu di atas kain hijau."
   }
 }
