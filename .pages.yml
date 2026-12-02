@@ -69,6 +69,13 @@ content:
             fields:
               - { name: label, label: Label, type: string }
               - { name: href, label: Tautan, type: string }
+          - name: fakta
+            label: Fakta singkat di beranda
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: nilai, label: Isi, type: string }
           - name: catatan
             label: Catatan pada foto
             type: object
@@ -198,6 +205,19 @@ content:
               - { name: catatan, label: Catatan, type: text }
               - { name: todoPersyaratan, label: Catatan internal persyaratan, type: string }
               - { name: todoSetelahKirim, label: Catatan internal setelah kirim, type: string }
+          - name: tanya
+            label: Pertanyaan wali santri
+            type: object
+            fields:
+              - { name: judul, label: Judul, type: string }
+              - name: daftar
+                label: Daftar pertanyaan
+                type: object
+                list: true
+                fields:
+                  - { name: tanya, label: Pertanyaan, type: string }
+                  - { name: jawab, label: Jawaban, type: text }
+                  - { name: menyusul, label: Jawaban menyusul, type: boolean }
 
       - name: kontak
         label: Kontak dan lokasi
@@ -236,6 +256,12 @@ content:
               - { name: tautan, label: Label tautan peta, type: string }
               - { name: embed, label: Tautan sematan peta (embed), type: string }
               - { name: todo, label: Catatan internal, type: string }
+          - name: aksi
+            label: Tombol akhir bagian kontak
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Tautan, type: string }
 
       - name: footer
         label: Footer

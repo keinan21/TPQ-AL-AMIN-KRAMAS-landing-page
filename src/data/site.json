@@ -28,7 +28,7 @@
         "href": "#tentang"
       },
       {
-        "label": "Program",
+        "label": "Program & Jadwal",
         "href": "#program"
       },
       {
@@ -58,6 +58,20 @@
       "label": "Kenali TPQ",
       "href": "#tentang"
     },
+    "fakta": [
+      {
+        "label": "Metode",
+        "nilai": "Yanbu’a"
+      },
+      {
+        "label": "Ujian",
+        "nilai": "Badko LPQ Kota Semarang"
+      },
+      {
+        "label": "Lokasi",
+        "nilai": "Kramas, Tembalang"
+      }
+    ],
     "catatan": {
       "judul": "Yanbu’a",
       "isi": "Standar dari Kudus"
@@ -224,6 +238,31 @@
       "catatan": "Menyusul.",
       "todoPersyaratan": "persyaratan pendaftaran dari pengurus",
       "todoSetelahKirim": "langkah setelah formulir dikirim"
+    },
+    "tanya": {
+      "judul": "Pertanyaan wali santri",
+      "daftar": [
+        {
+          "tanya": "Di mana lokasi TPQ?",
+          "jawab": "Di Kramas, Tembalang. Alamat lengkap ada di bagian Kontak.",
+          "menyusul": false
+        },
+        {
+          "tanya": "Metode belajarnya apa?",
+          "jawab": "Mengikuti metode Yanbu’a standar Kudus.",
+          "menyusul": false
+        },
+        {
+          "tanya": "Apakah ada biaya pendaftaran?",
+          "jawab": "Menyusul.",
+          "menyusul": true
+        },
+        {
+          "tanya": "Usia berapa anak bisa mulai?",
+          "jawab": "Menyusul.",
+          "menyusul": true
+        }
+      ]
     }
   },
   "kontak": {
@@ -260,6 +299,10 @@
       "tautan": "Buka di Google Maps",
       "embed": "https://maps.google.com/maps?q=Yayasan%20Bustanul%20Ulum%20Al%20Mubarak%20Kramas%20%2F%20TPQ%20Al%20Amin%2C%20Jl.%20Mulawarman%20Utara%20II%20No.36%2C%20Kramas%2C%20Kec.%20Tembalang%2C%20Kota%20Semarang%2C%20Jawa%20Tengah%2050278&z=17&output=embed",
       "todo": ""
+    },
+    "aksi": {
+      "label": "Daftar santri baru",
+      "href": "#pendaftaran"
     }
   },
   "footer": {

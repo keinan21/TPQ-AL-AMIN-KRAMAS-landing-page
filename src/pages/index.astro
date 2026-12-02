@@ -86,6 +86,17 @@ const jsonLd = {
             <a class="btn btn--primary" href={site.hero.utama.href}>{site.hero.utama.label}</a>
             <a class="link-quiet" href={site.hero.sekunder.href}>{site.hero.sekunder.label}</a>
           </div>
+
+          <dl class="hero-facts">
+            {
+              site.hero.fakta.map((fakta) => (
+                <div class="hero-fact">
+                  <dt>{fakta.label}</dt>
+                  <dd>{fakta.nilai}</dd>
+                </div>
+              ))
+            }
+          </dl>
         </div>
 
         <div class="hero-visual">
@@ -236,7 +247,7 @@ const jsonLd = {
           </div>
         </div>
 
-        <div class="doc-block">
+        <div class="doc-block" id="dokumentasi">
           <div class="doc-head">
             <h3>{site.program.dokumentasi.judul}</h3>
             <p>{site.program.dokumentasi.ringkas}</p>
@@ -304,6 +315,22 @@ const jsonLd = {
             <!-- TODO: langkah setelah formulir dikirim -->
           </div>
         </div>
+      </div>
+
+      <div class="shell faq">
+        <h3 class="faq-title">{site.pendaftaran.tanya.judul}</h3>
+        <div class="faq-list">
+          {
+            site.pendaftaran.tanya.daftar.map((item) => (
+              <details class="faq-item">
+                <summary>{item.tanya}</summary>
+                <p class:list={["faq-answer", item.menyusul && "faq-answer--pending"]}>{item.jawab}</p>
+              </details>
+            ))
+          }
+        </div>
+        <!-- TODO: biaya dari pengurus -->
+        <!-- TODO: usia minimal dari pengurus -->
       </div>
     </section>
 
@@ -377,6 +404,10 @@ const jsonLd = {
             </p>
           </noscript>
         </figure>
+      </div>
+
+      <div class="shell contact-cta">
+        <a class="btn btn--primary" href={site.kontak.aksi.href}>{site.kontak.aksi.label}</a>
       </div>
     </section>
   </main>
