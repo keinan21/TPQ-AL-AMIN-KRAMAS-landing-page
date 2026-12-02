@@ -371,10 +371,24 @@
     "tipe": "string"
   },
   {
+    "key": "program.dokumentasi.daftar[0].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 1",
+    "catatan": "Satu kalimat singkat",
+    "tipe": "string"
+  },
+  {
     "key": "program.dokumentasi.daftar[1].judul",
     "bagian": "Program",
     "pertanyaan": "Nama video nomor 2",
     "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[1].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 2",
+    "catatan": "Satu kalimat singkat",
     "tipe": "string"
   },
   {
@@ -385,10 +399,24 @@
     "tipe": "string"
   },
   {
+    "key": "program.dokumentasi.daftar[2].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 3",
+    "catatan": "Satu kalimat singkat",
+    "tipe": "string"
+  },
+  {
     "key": "program.dokumentasi.daftar[3].judul",
     "bagian": "Program",
     "pertanyaan": "Nama video nomor 4",
     "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[3].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 4",
+    "catatan": "Satu kalimat singkat",
     "tipe": "string"
   },
   {
@@ -399,10 +427,24 @@
     "tipe": "string"
   },
   {
+    "key": "program.dokumentasi.daftar[4].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 5",
+    "catatan": "Satu kalimat singkat",
+    "tipe": "string"
+  },
+  {
     "key": "program.dokumentasi.daftar[5].judul",
     "bagian": "Program",
     "pertanyaan": "Nama video nomor 6",
     "catatan": "Judul daftar putar YouTube",
+    "tipe": "string"
+  },
+  {
+    "key": "program.dokumentasi.daftar[5].ket",
+    "bagian": "Program",
+    "pertanyaan": "Keterangan video nomor 6",
+    "catatan": "Satu kalimat singkat",
     "tipe": "string"
   },
   {

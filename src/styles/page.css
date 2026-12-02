@@ -546,24 +546,58 @@ address { font-style: normal; }
 }
 .doc-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
-  gap: 0 var(--gap-columns);
-  margin: var(--space-md) 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin: var(--space-lg) 0 0;
   padding: 0;
   list-style: none;
 }
-.doc-list li { border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-paper) 18%, transparent); }
-.doc-list a {
-  display: block;
-  min-height: var(--control-h);
-  padding-block: var(--space-xs);
-  line-height: 1.35;
+.doc-item { display: flex; min-width: 0; }
+.doc-link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: center;
+  width: 100%;
+  padding: var(--space-sm);
   color: var(--color-paper);
-  font-size: var(--text-md);
-  font-weight: 600;
   text-decoration: none;
+  background-color: color-mix(in oklab, var(--color-paper) 6%, transparent);
+  border: var(--rule-hair) solid color-mix(in oklab, var(--color-paper) 14%, transparent);
+  border-radius: var(--radius-stock);
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
 }
-.doc-list a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.doc-link:hover,
+.doc-link:focus-visible {
+  background-color: color-mix(in oklab, var(--color-paper) 11%, transparent);
+  border-color: color-mix(in oklab, var(--color-accent) 40%, transparent);
+}
+.doc-link:hover .doc-title {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.doc-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-accent);
+  background-color: color-mix(in oklab, var(--color-accent) 16%, transparent);
+  border-radius: var(--radius-stock);
+}
+.doc-icon svg { display: block; width: 22px; height: 22px; }
+.doc-text {
+  display: grid;
+  gap: var(--space-3xs);
+  min-width: 0;
+}
+.doc-title { font-size: var(--text-md); font-weight: 600; line-height: 1.25; }
+.doc-ket {
+  color: color-mix(in oklab, var(--color-paper) 78%, transparent);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
 
 
 /* Registration */
@@ -849,6 +883,7 @@ address { font-style: normal; }
   .method-band { grid-template-columns: minmax(0, 1fr); }
   .mujahadah { grid-template-columns: 112px minmax(0, 1fr); gap: var(--space-md); }
   .doc-head { grid-template-columns: minmax(0, 1fr); }
+  .doc-list { grid-template-columns: minmax(0, 1fr); }
   .channel a { grid-template-columns: minmax(0, 1fr); }
   .channel-note { text-align: left; }
   .reg-paper { padding: var(--space-lg); }

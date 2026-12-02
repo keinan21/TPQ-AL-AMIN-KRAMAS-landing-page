@@ -52,11 +52,17 @@ Program,program.jadwal.catatan,Catatan di bawah jadwal,Pengurus ada di TPQ.,Satu
 Program,program.dokumentasi.judul,Judul bagian dokumentasi,Dokumentasi kegiatan,Nama bagian di halaman
 Program,program.dokumentasi.ringkas,Ringkasan dokumentasi,Rekaman kegiatan dan kajian di YouTube TPQ.,Satu kalimat pengantar
 Program,program.dokumentasi.daftar[0].judul,Nama video nomor 1,Ujian Bersama Badko Semarang,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[0].ket,Keterangan video nomor 1,,Satu kalimat singkat
 Program,program.dokumentasi.daftar[1].judul,Nama video nomor 2,Kegiatan Santri TPQ,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[1].ket,Keterangan video nomor 2,,Satu kalimat singkat
 Program,program.dokumentasi.daftar[2].judul,Nama video nomor 3,Prestasi TPQ Al Amin,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[2].ket,Keterangan video nomor 3,,Satu kalimat singkat
 Program,program.dokumentasi.daftar[3].judul,Nama video nomor 4,Kajian Islam,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[3].ket,Keterangan video nomor 4,,Satu kalimat singkat
 Program,program.dokumentasi.daftar[4].judul,Nama video nomor 5,Amalan Salafus Shaleh Dalam Setahun,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[4].ket,Keterangan video nomor 5,,Satu kalimat singkat
 Program,program.dokumentasi.daftar[5].judul,Nama video nomor 6,Kitab Syair Alala,Judul daftar putar YouTube
+Program,program.dokumentasi.daftar[5].ket,Keterangan video nomor 6,,Satu kalimat singkat
 Pendaftaran,pendaftaran.judul,Judul bagian Pendaftaran,Pendaftaran santri baru,Nama bagian di halaman
 Pendaftaran,pendaftaran.ringkas,Ringkasan pendaftaran,"Formulir digital disiapkan pengurus. Sementara itu, datang langsung.",Satu kalimat pengantar
 Pendaftaran,pendaftaran.status,Status pendaftaran,Segera dibuka,Contoh: Segera dibuka

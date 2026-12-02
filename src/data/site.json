@@ -176,27 +176,33 @@
       "daftar": [
         {
           "judul": "Ujian Bersama Badko Semarang",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3bnOhapbgO89U_ufTTJJYQ"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3bnOhapbgO89U_ufTTJJYQ",
+          "ket": "Rekaman ujian bersama Badko."
         },
         {
           "judul": "Kegiatan Santri TPQ",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3_F5w5Vvzfxzihi8iTvp2Z"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3_F5w5Vvzfxzihi8iTvp2Z",
+          "ket": "Kegiatan harian santri."
         },
         {
           "judul": "Prestasi TPQ Al Amin",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3sbmmG4QECBFRRKnQv9OVP"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3sbmmG4QECBFRRKnQv9OVP",
+          "ket": "Rekaman prestasi santri."
         },
         {
           "judul": "Kajian Islam",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK12y0-d0m4ABtr0o3cww5XI"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK12y0-d0m4ABtr0o3cww5XI",
+          "ket": "Kajian rutin pengurus."
         },
         {
           "judul": "Amalan Salafus Shaleh Dalam Setahun",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK1wOiF6RIhQMJyvL_b6eJ77"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK1wOiF6RIhQMJyvL_b6eJ77",
+          "ket": "Kajian amalan salafus shaleh."
         },
         {
           "judul": "Kitab Syair Alala",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK09UruYcGrDTj7u8dJrsb3K"
+          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK09UruYcGrDTj7u8dJrsb3K",
+          "ket": "Pembacaan Syair Alala."
         }
       ]
     }

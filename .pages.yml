@@ -169,6 +169,7 @@ content:
                 list: true
                 fields:
                   - { name: judul, label: Judul daftar putar, type: string }
+                  - { name: ket, label: Keterangan singkat, type: string }
                   - { name: href, label: Tautan, type: string }
 
       - name: pendaftaran
