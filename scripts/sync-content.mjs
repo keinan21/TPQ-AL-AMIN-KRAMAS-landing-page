@@ -21,6 +21,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE_PATH = resolve(ROOT, "src/data/site.json");
 const SCHEMA_PATH = resolve(ROOT, "content/schema.json");
 const PHOTO_DIR = resolve(ROOT, "src/assets/photos");
+const PHOTO_MANIFEST = resolve(ROOT, "content/foto-sumber.json");
 
 const BROWSER_UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -193,10 +194,23 @@ function looksLikeImage(bytes) {
   return undefined;
 }
 
+let photoSources = {};
+try {
+  photoSources = JSON.parse(readFileSync(PHOTO_MANIFEST, "utf8"));
+} catch {
+  photoSources = {};
+}
+
 async function syncPhoto(key, link) {
   const url = resolvePhotoUrl(link);
   if (!url) {
     warn(`foto ${key}: tautan tidak dikenali, foto lama dipertahankan`);
+    stats.skipped += 1;
+    return;
+  }
+  // Tautan yang sama dengan sinkronisasi terakhir tidak diunduh ulang:
+  // mencegah foto ter-reencode (dan menurun kualitasnya) tiap 30 menit.
+  if (photoSources[key] === url && existsSync(resolve(PHOTO_DIR, `${key}.jpg`))) {
     stats.skipped += 1;
     return;
   }
@@ -232,6 +246,7 @@ async function syncPhoto(key, link) {
       .jpeg({ quality: 82, mozjpeg: true })
       .toFile(temp);
     renameSync(temp, target);
+    photoSources[key] = url;
     stats.changed += 1;
   } catch (error) {
     rmSync(temp, { force: true });
@@ -333,6 +348,10 @@ if (!fotoSource) {
     warn(`sheet foto tidak bisa dibaca (${error.message}) — foto lama dipertahankan`);
     stats.skipped += 1;
   }
+}
+
+if (JSON.stringify(photoSources) !== JSON.stringify({})) {
+  writeFileSync(PHOTO_MANIFEST, JSON.stringify(photoSources, null, 2) + "\n");
 }
 
 const next = JSON.stringify(site, null, 2) + "\n";

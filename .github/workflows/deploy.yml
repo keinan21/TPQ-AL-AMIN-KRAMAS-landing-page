@@ -8,7 +8,7 @@ on:
     - cron: "*/30 * * * *"
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -73,3 +73,24 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Simpan foto hasil unduhan dan catatan sumbernya, supaya cron berikutnya
+  # tidak mengunduh dan mengompres ulang foto yang sama setiap 30 menit.
+  simpan:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Commit synced photos
+        run: |
+          if [ -z "$(git status --porcelain -- src/assets/photos content/foto-sumber.json)" ]; then
+            echo "Tidak ada foto baru."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/assets/photos content/foto-sumber.json
+          git commit -m "chore: simpan foto dari sheets [skip ci]"
+          git push
