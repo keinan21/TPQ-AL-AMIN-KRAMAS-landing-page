@@ -42,13 +42,18 @@ Aturan penting:
 2. Klik kanan foto → **Bagikan** → ubah akses menjadi **Siapa saja yang
    memiliki tautan**.
 3. Salin tautan foto.
-4. Buka **Sheet foto**, tempel tautan itu di kolom **Tautan Drive** pada baris
+4. Buka **Sheet foto**, tempel tautan itu di kolom **Tautan Foto** (kolom lama
+   bernama "Tautan Drive" tetap terbaca) pada baris
    foto yang ingin diganti (`mushaf`, `ruang`, atau `tasbih`).
 5. Tunggu paling lama 30 menit, lalu muat ulang website.
 
 Foto harus berjenis JPG, PNG, atau WebP. Foto yang terlalu besar akan
 dikecilkan otomatis. Kalau tautan salah atau foto tidak bisa diunduh, website
 tetap memakai foto lama, jadi website tidak akan rusak.
+
+Selain Google Drive, kolom itu juga menerima **tautan gambar langsung**
+(misalnya dari Unsplash). Fotonya tetap diunduh dan disimpan di server sendiri,
+jadi website tidak menumpang gambar orang lain saat dibuka.
 
 ## Kalau ada yang salah
 

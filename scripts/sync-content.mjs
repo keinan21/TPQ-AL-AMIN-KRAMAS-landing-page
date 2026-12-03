@@ -165,8 +165,26 @@ function driveFileId(value) {
   return /^[A-Za-z0-9_-]{10,}$/.test(input) ? input : undefined;
 }
 
+/**
+ * Terima tautan Drive, ID Drive polos, atau URL gambar langsung (mis. Unsplash).
+ * Semua diunduh lalu disimpan lokal, jadi tidak ada hotlink di situs.
+ */
+function resolvePhotoUrl(value) {
+  const input = value.trim();
+  const patterns = [/\/file\/d\/([A-Za-z0-9_-]{10,})/, /[?&]id=([A-Za-z0-9_-]{10,})/];
+  for (const pattern of patterns) {
+    const match = input.match(pattern);
+    if (match) return `https://drive.google.com/uc?export=download&id=${match[1]}`;
+  }
+  if (/^https?:\/\//i.test(input)) return input;
+  if (/^[A-Za-z0-9_-]{10,}$/.test(input)) {
+    return `https://drive.google.com/uc?export=download&id=${input}`;
+  }
+  return undefined;
+}
+
 function looksLikeImage(bytes) {
-  if (bytes.length < 12) return undefined;
+  if (bytes.length < 12 || bytes.length < 8_000) return undefined;
   if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return "jpeg";
   if (bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return "png";
   const riff = bytes.subarray(0, 4).toString("latin1");
@@ -176,13 +194,12 @@ function looksLikeImage(bytes) {
 }
 
 async function syncPhoto(key, link) {
-  const fileId = driveFileId(link);
-  if (!fileId) {
-    warn(`foto ${key}: tautan Drive tidak dikenali, foto lama dipertahankan`);
+  const url = resolvePhotoUrl(link);
+  if (!url) {
+    warn(`foto ${key}: tautan tidak dikenali, foto lama dipertahankan`);
     stats.skipped += 1;
     return;
   }
-  const url = `https://drive.google.com/uc?export=download&id=${fileId}`;
   let bytes;
   try {
     const res = await fetch(url, {
@@ -200,7 +217,7 @@ async function syncPhoto(key, link) {
 
   const kind = looksLikeImage(bytes);
   if (!kind) {
-    warn(`foto ${key}: isi Drive bukan JPEG/PNG/WebP, foto lama dipertahankan`);
+    warn(`foto ${key}: isinya bukan gambar JPEG/PNG/WebP, foto lama dipertahankan`);
     stats.skipped += 1;
     return;
   }
@@ -293,7 +310,13 @@ if (!fotoSource) {
     const records = toRecords(parseCsv(await readSheet(fotoSource)));
     for (const record of records) {
       const key = record.kunci;
-      const link = record["tautan drive"] ?? record.tautan_drive ?? "";
+      const link =
+        record["tautan foto"] ??
+        record["tautan drive"] ??
+        record.tautan_foto ??
+        record.tautan_drive ??
+        record.tautan ??
+        "";
       if (!key) continue;
       if (!photoKeys.has(key)) {
         warn(`kunci foto tidak dikenal: ${key}`);
