@@ -11,7 +11,6 @@
       "baris3": "Kota Semarang, Jawa Tengah 50278"
     },
     "instagram": "https://www.instagram.com/tpqalaminkramasofficial/",
-    "youtube": "https://www.youtube.com/@tpqalaminkramasofficial5070",
     "namaLain": "LPQ Al Amin Kramas",
     "yayasan": "Yayasan Bustanul Ulum Al Mubarak Kramas",
     "kota": "Semarang",
@@ -47,9 +46,7 @@
   },
   "hero": {
     "judul": "Belajar mengaji, pelan-pelan sampai lancar.",
-    "sambutan": "Anak-anak membaca Al-Qur’an dengan metode Yanbu’a, ditemani pengurus di Kramas.",
-    "arab": "اِقْرَأْ",
-    "arabArti": "Bacalah",
+    "sambutan": "Anak-anak di Kramas belajar membaca Al-Qur’an dengan metode Yanbu’a, standar dari Kudus, dan diuji bersama Badko LPQ Kota Semarang.",
     "utama": {
       "label": "Daftar santri baru",
       "href": "#pendaftaran"
@@ -57,258 +54,124 @@
     "sekunder": {
       "label": "Kenali TPQ",
       "href": "#tentang"
-    },
-    "fakta": [
-      {
-        "label": "Metode",
-        "nilai": "Yanbu’a"
-      },
-      {
-        "label": "Ujian",
-        "nilai": "Badko LPQ Kota Semarang"
-      },
-      {
-        "label": "Lokasi",
-        "nilai": "Kramas, Tembalang"
-      }
-    ],
-    "catatan": {
-      "judul": "Yanbu’a",
-      "isi": "Standar dari Kudus"
     }
   },
   "tentang": {
     "judul": "Ruang belajar Al-Qur’an",
-    "paragraf": "Lembaga pendidikan Al-Qur’an untuk anak di Kramas, Tembalang, di bawah Yayasan Bustanul Ulum Al Mubarak.",
-    "fakta": [
-      {
-        "label": "Penyelenggara",
-        "nilai": "Yayasan Bustanul Ulum Al Mubarak"
-      },
-      {
-        "label": "Nama lain",
-        "nilai": "LPQ Al Amin Kramas"
-      },
-      {
-        "label": "Ujian",
-        "nilai": "Badko LPQ Kota Semarang"
-      },
-      {
-        "label": "Ekstrakurikuler",
-        "nilai": "Rebana dan kaligrafi"
-      }
-    ],
+    "paragraf": "Lembaga pendidikan Al-Qur’an untuk anak di bawah Yayasan Bustanul Ulum Al Mubarak, dikenal juga sebagai LPQ Al Amin Kramas. Santri belajar membaca Al-Qur’an, ditemani pengurus yang menuntun setahap demi setahap. Rebana dan kaligrafi menjadi kegiatan ekstrakurikuler. Semua kegiatan berjalan di TPQ, tempat anak-anak belajar bersama.",
     "prinsipJudul": "Yang kami jaga",
     "prinsip": [
       {
         "judul": "Pelan-pelan, sampai lancar",
-        "isi": "Menuntun anak membaca setahap demi setahap."
+        "isi": "Menuntun anak membaca setahap demi setahap. Yang dijaga adalah bacaan yang benar dan kebiasaan yang tumbuh."
       },
       {
         "judul": "Bersama wali santri",
-        "isi": "Mujahadah malam Sabtu legi terbuka untuk wali santri."
+        "isi": "Mujahadah malam Sabtu legi terbuka untuk wali santri dan warga sekitar. Doa bersama ini menjadi bagian dari kegiatan TPQ."
       },
       {
         "judul": "Ruang untuk berlatih",
-        "isi": "Rebana dan kaligrafi menjadi kegiatan ekstrakurikuler."
+        "isi": "Rebana dan kaligrafi menjadi kegiatan ekstrakurikuler, ruang berlatih di luar mengaji. Anak-anak bisa mencoba hal baru di sana."
       }
-    ],
-    "tujuan": {
-      "judul": "Tujuan pendidikan",
-      "tag": "Menyusul",
-      "catatan": "Pengurus sedang merumuskan tujuan pendidikan.",
-      "todo": "tujuan pendidikan dari pengurus"
-    }
+    ]
   },
   "program": {
     "judul": "Program dan jadwal",
     "ringkas": "Yang dipelajari santri dan kegiatan di TPQ.",
-    "metode": {
-      "judul": "Metode Yanbu’a",
-      "isi": "Mengikuti standar dari Kudus."
-    },
     "daftar": [
       {
         "judul": "Mengaji dengan Yanbu’a",
-        "isi": "Belajar huruf, harakat, dan bacaan berurutan."
+        "isi": "Belajar huruf, harakat, dan bacaan berurutan. Setiap anak maju dengan ritmenya sendiri.",
+        "gambar": "mengaji.jpg"
       },
       {
         "judul": "Ujian bersama Badko LPQ",
-        "isi": "Ujian bersama Badko LPQ Kota Semarang."
+        "isi": "Menandai selesainya satu tahap belajar.",
+        "gambar": "ujian.jpg"
       },
       {
         "judul": "Rebana",
-        "isi": "Latihan rebana bersama teman-teman TPQ."
+        "isi": "Latihan rebana bersama teman-teman TPQ.",
+        "gambar": "rebana.jpg"
       },
       {
         "judul": "Kaligrafi",
-        "isi": "Menulis huruf Arab dengan rapi."
+        "isi": "Menulis huruf Arab dengan rapi.",
+        "gambar": "kaligrafi.jpg"
       }
     ],
     "mujahadah": {
-      "judul": "Malam Sabtu legi",
-      "isi": "Bersama wali santri dan warga.",
-      "butir": [
-        "Asmaul Husna",
-        "Basmalah 786 kali",
-        "Doa anak sholeh"
-      ]
-    },
-    "jadwal": {
-      "judul": "Jadwal",
-      "baris": [
-        {
-          "label": "Jadwal kegiatan",
-          "nilai": "Belum ditetapkan"
-        },
-        {
-          "label": "Kategori kelas",
-          "nilai": "Belum ditetapkan"
-        }
-      ],
-      "catatan": "Pengurus ada di TPQ.",
-      "todoJadwal": "jadwal kegiatan dari pengurus",
-      "todoKelas": "kategori kelas dari pengurus"
-    },
-    "dokumentasi": {
-      "judul": "Dokumentasi kegiatan",
-      "ringkas": "Rekaman kegiatan dan kajian di YouTube TPQ.",
-      "daftar": [
-        {
-          "judul": "Ujian Bersama Badko Semarang",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3bnOhapbgO89U_ufTTJJYQ",
-          "ket": "Rekaman ujian bersama Badko."
-        },
-        {
-          "judul": "Kegiatan Santri TPQ",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3_F5w5Vvzfxzihi8iTvp2Z",
-          "ket": "Kegiatan santri di TPQ."
-        },
-        {
-          "judul": "Prestasi TPQ Al Amin",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK3sbmmG4QECBFRRKnQv9OVP",
-          "ket": "Rekaman prestasi santri."
-        },
-        {
-          "judul": "Kajian Islam",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK12y0-d0m4ABtr0o3cww5XI",
-          "ket": "Kajian keislaman."
-        },
-        {
-          "judul": "Amalan Salafus Shaleh Dalam Setahun",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK1wOiF6RIhQMJyvL_b6eJ77",
-          "ket": "Kajian amalan salafus shaleh."
-        },
-        {
-          "judul": "Kitab Syair Alala",
-          "href": "https://www.youtube.com/playlist?list=PLBeikVu-GFK09UruYcGrDTj7u8dJrsb3K",
-          "ket": "Pembacaan Syair Alala."
-        }
-      ]
+      "judul": "Mujahadah malam Sabtu legi",
+      "isi": "Bersama wali santri dan warga, kami membaca Asmaul Husna, Basmalah 786 kali, dan doa anak sholeh.",
+      "gambar": "mujahadah.jpg"
     }
   },
   "pendaftaran": {
     "judul": "Pendaftaran santri baru",
-    "ringkas": "Formulir digital disiapkan pengurus. Sementara itu, datang langsung.",
-    "status": "Segera dibuka",
+    "ringkas": "Tiga langkah yang bisa ditempuh sebelum mendaftar.",
     "formulir": {
-      "judul": "Formulir pendaftaran",
-      "isi": "Formulir belum tersedia.",
-      "tombol": "Kirim formulir",
-      "catatan": "Belum bisa dikirim.",
-      "kosong": "Isian menyusul"
+      "tombol": "Tanya lewat Instagram"
     },
-    "langkahJudul": "Sambil menunggu",
     "langkah": [
       {
         "judul": "Datang ke TPQ",
-        "isi": "Kunjungi TPQ di Kramas.",
+        "isi": "Kunjungi TPQ di Kramas dan temui pengurus; alamat lengkap ada di",
         "href": "#kontak",
-        "tautan": "Lihat alamat"
+        "tautan": "bagian Kontak."
       },
       {
         "judul": "Tanya langsung",
-        "isi": "Tanyakan langsung kepada pengurus.",
+        "isi": "Sampaikan pertanyaan seputar pendaftaran kepada pengurus.",
         "href": "",
         "tautan": ""
       },
       {
         "judul": "Ikuti kabar",
-        "isi": "Kabar diumumkan lewat Instagram.",
+        "isi": "Kabar pendaftaran diumumkan lewat Instagram.",
         "href": "https://www.instagram.com/tpqalaminkramasofficial/",
         "tautan": "Buka Instagram"
       }
     ],
-    "persyaratan": {
-      "judul": "Persyaratan",
-      "catatan": "Menyusul.",
-      "todoPersyaratan": "persyaratan pendaftaran dari pengurus",
-      "todoSetelahKirim": "langkah setelah formulir dikirim"
-    },
     "tanya": {
       "judul": "Pertanyaan wali santri",
       "daftar": [
         {
           "tanya": "Di mana lokasi TPQ?",
-          "jawab": "Di Kramas, Tembalang. Alamat lengkap ada di bagian Kontak.",
-          "menyusul": false
+          "jawab": "Di Kramas, Tembalang. Alamat lengkap dan peta ada di bagian Kontak."
         },
         {
           "tanya": "Metode belajarnya apa?",
-          "jawab": "Mengikuti metode Yanbu’a standar Kudus.",
-          "menyusul": false
+          "jawab": "Mengikuti metode Yanbu’a standar Kudus, dari huruf sampai bacaan."
         },
         {
           "tanya": "Apakah ada biaya pendaftaran?",
-          "jawab": "Menyusul.",
-          "menyusul": true
+          "jawab": ""
         },
         {
           "tanya": "Usia berapa anak bisa mulai?",
-          "jawab": "Menyusul.",
-          "menyusul": true
+          "jawab": ""
         }
       ]
     }
   },
   "kontak": {
     "judul": "Kontak dan lokasi",
-    "ringkas": "Alamat lengkap dan saluran resmi TPQ.",
-    "alamatLabel": "Alamat",
-    "saluranJudul": "Saluran resmi",
+    "ringkas": "Alamat lengkap, peta, dan saluran resmi TPQ.",
     "saluran": [
       {
         "label": "Instagram",
-        "nilai": "@tpqalaminkramasofficial",
-        "href": "https://www.instagram.com/tpqalaminkramasofficial/",
-        "catatan": "Kabar kegiatan dan pendaftaran"
+        "href": "https://www.instagram.com/tpqalaminkramasofficial/"
       },
       {
         "label": "YouTube",
-        "nilai": "TPQ Al Amin Kramas Official",
-        "href": "https://www.youtube.com/@tpqalaminkramasofficial5070",
-        "catatan": "Kanal YouTube resmi"
+        "href": "https://www.youtube.com/@tpqalaminkramasofficial5070"
       }
     ],
-    "jam": {
-      "judul": "Jam layanan",
-      "tag": "Belum ditetapkan",
-      "catatan": "Jam layanan belum ditetapkan. Pengurus dapat ditemui langsung di lokasi TPQ.",
-      "todo": "jam layanan dari pengurus"
-    },
     "peta": {
       "judul": "Peta lokasi",
-      "tag": "Kramas, Tembalang",
-      "label": "Jl. Mulawarman Utara II No.36",
-      "catatan": "Peta dari Google Maps.",
-      "href": "https://www.google.com/maps/place/Yayasan+Bustanul+Ulum+Al+Mubarak+Kramas+%2FTPQ+AL+AMIN,+Jl.+Mulawarman+Utara+II+No.36,+Kramas,+Kec.+Tembalang,+Kota+Semarang,+Jawa+Tengah+50278/data=!4m2!3m1!1s0x2e708f003f731c01:0x305bc2ae825946a4",
+      "href": "https://www.google.com/maps/place/Yayasan+Bustanul+Ulum+Al+Mubarak+Kramas+%2FTPQ+AL+AMIN,+Jl.+Mulawarman+Utara+II+No.36,+Kramas,+Kec.+Tembalang,+Kota+Semarang,+Jawa+Tengah+50278/data=!4m2!3m1!1s0x2e708003f731c01:0x305bc2ae825946a4",
       "tautan": "Buka di Google Maps",
-      "embed": "https://maps.google.com/maps?q=Yayasan%20Bustanul%20Ulum%20Al%20Mubarak%20Kramas%20%2F%20TPQ%20Al%20Amin%2C%20Jl.%20Mulawarman%20Utara%20II%20No.36%2C%20Kramas%2C%20Kec.%20Tembalang%2C%20Kota%20Semarang%2C%20Jawa%20Tengah%2050278&z=17&output=embed",
-      "todo": ""
-    },
-    "aksi": {
-      "label": "Daftar santri baru",
-      "href": "#pendaftaran"
+      "embed": "https://www.openstreetmap.org/export/embed.html?bbox=110.4363%2C-7.0704%2C110.4463%2C-7.0624&layer=mapnik&marker=-7.0664%2C110.4413"
     }
   },
   "footer": {
@@ -318,8 +181,6 @@
     "saluranJudul": "Saluran"
   },
   "foto": {
-    "mushaf": "Mushaf Al-Qur’an bersampul hijau berhias emas di atas rehal kayu, dengan latar karpet bermotif geometris.",
-    "ruang": "Interior masjid dengan lampu kuning besar dan rak kitab di tiga lengkung dinding.",
-    "tasbih": "Mushaf terbuka dengan tasbih kayu di atas kain hijau."
+    "mushaf": "Mushaf Al-Qur’an bersampul hijau berhias emas di atas rehal kayu, dengan latar karpet bermotif geometris."
   }
 }

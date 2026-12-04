@@ -8,35 +8,21 @@ Identitas,situs.alamat.baris1,Alamat baris pertama,Jl. Mulawarman Utara II No.36
 Identitas,situs.alamat.baris2,Alamat baris kedua,"Kramas, Kec. Tembalang",Kampung dan kecamatan
 Identitas,situs.alamat.baris3,Alamat baris ketiga,"Kota Semarang, Jawa Tengah 50278","Kota, provinsi, kode pos"
 Identitas,situs.instagram,Tautan Instagram TPQ,https://www.instagram.com/tpqalaminkramasofficial/,"Diawali https://, tanpa spasi"
-Identitas,situs.youtube,Tautan YouTube TPQ,https://www.youtube.com/@tpqalaminkramasofficial5070,"Diawali https://, tanpa spasi"
 Identitas,situs.yayasan,Nama yayasan penyelenggara,Yayasan Bustanul Ulum Al Mubarak Kramas,Tertulis juga di footer
 Halaman Depan,hero.judul,Judul besar halaman depan,"Belajar mengaji, pelan-pelan sampai lancar.","Kalimat pembuka, paling menonjol"
 Halaman Depan,hero.sambutan,Kalimat penjelas di bawah judul,"Anak-anak membaca Al-Qur’an dengan metode Yanbu’a, ditemani pengurus di Kramas.",Cukup satu kalimat
-Halaman Depan,hero.arab,Tulisan Arab di halaman depan,اِقْرَأْ,Satu kata Arab
-Halaman Depan,hero.arabArti,Arti tulisan Arab itu,Bacalah,Terjemahan singkat
 Halaman Depan,hero.utama.label,Tulisan tombol utama,Daftar santri baru,Tombol paling mencolok
-Halaman Depan,hero.sekunder.label,Tulisan tombol kedua,Kenali TPQ,Tombol di sebelah utama
-Halaman Depan,hero.catatan.judul,Judul kotak kecil di bawah,Yanbu’a,Satu atau dua kata
-Halaman Depan,hero.catatan.isi,Isi kotak kecil di bawah,Standar dari Kudus,Penjelasan singkat judul kotak
-Halaman Depan,hero.fakta[0].nilai,Isi keterangan singkat nomor 1,Yanbu’a,Keterangan pendek di bawah tombol
-Halaman Depan,hero.fakta[1].nilai,Isi keterangan singkat nomor 2,Badko LPQ Kota Semarang,Keterangan pendek di bawah tombol
-Halaman Depan,hero.fakta[2].nilai,Isi keterangan singkat nomor 3,"Kramas, Tembalang",Keterangan pendek di bawah tombol
+Halaman Depan,hero.sekunder.label,Tulisan tombol kedua di halaman depan,Kenali TPQ,Mengarah ke bagian Tentang
 Tentang,tentang.judul,Judul bagian Tentang,Ruang belajar Al-Qur’an,Nama bagian di halaman
 Tentang,tentang.paragraf,Paragraf penjelasan TPQ,"Lembaga pendidikan Al-Qur’an untuk anak di Kramas, Tembalang, di bawah Yayasan Bustanul Ulum Al Mubarak.",Dua sampai tiga kalimat
-Tentang,tentang.fakta[0].nilai,Isi keterangan tentang nomor 1,Yayasan Bustanul Ulum Al Mubarak,Keterangan singkat saja
-Tentang,tentang.fakta[1].nilai,Isi keterangan tentang nomor 2,LPQ Al Amin Kramas,Keterangan singkat saja
-Tentang,tentang.fakta[2].nilai,Isi keterangan tentang nomor 3,Badko LPQ Kota Semarang,Keterangan singkat saja
-Tentang,tentang.fakta[3].nilai,Isi keterangan tentang nomor 4,Rebana dan kaligrafi,Keterangan singkat saja
 Tentang,tentang.prinsip[0].judul,Judul prinsip nomor 1,"Pelan-pelan, sampai lancar",Nilai yang dijaga TPQ
 Tentang,tentang.prinsip[0].isi,Penjelasan prinsip nomor 1,Menuntun anak membaca setahap demi setahap.,Satu kalimat saja
 Tentang,tentang.prinsip[1].judul,Judul prinsip nomor 2,Bersama wali santri,Nilai yang dijaga TPQ
 Tentang,tentang.prinsip[1].isi,Penjelasan prinsip nomor 2,Mujahadah malam Sabtu legi terbuka untuk wali santri.,Satu kalimat saja
 Tentang,tentang.prinsip[2].judul,Judul prinsip nomor 3,Ruang untuk berlatih,Nilai yang dijaga TPQ
 Tentang,tentang.prinsip[2].isi,Penjelasan prinsip nomor 3,Rebana dan kaligrafi menjadi kegiatan ekstrakurikuler.,Satu kalimat saja
-Tentang,tentang.tujuan.catatan,Keterangan tujuan pendidikan,Pengurus sedang merumuskan tujuan pendidikan.,Tulis menyusul bila belum ada
 Program,program.judul,Judul bagian Program,Program dan jadwal,Nama bagian di halaman
 Program,program.ringkas,Ringkasan isi program,Yang dipelajari santri dan kegiatan di TPQ.,Satu kalimat pengantar
-Program,program.metode.isi,Penjelasan metode belajar,Mengikuti standar dari Kudus.,Satu kalimat saja
 Program,program.daftar[0].judul,Nama program nomor 1,Mengaji dengan Yanbu’a,Kegiatan yang tersedia
 Program,program.daftar[0].isi,Penjelasan program nomor 1,"Belajar huruf, harakat, dan bacaan berurutan.",Satu kalimat saja
 Program,program.daftar[1].judul,Nama program nomor 2,Ujian bersama Badko LPQ,Kegiatan yang tersedia
@@ -45,28 +31,10 @@ Program,program.daftar[2].judul,Nama program nomor 3,Rebana,Kegiatan yang tersed
 Program,program.daftar[2].isi,Penjelasan program nomor 3,Latihan rebana bersama teman-teman TPQ.,Satu kalimat saja
 Program,program.daftar[3].judul,Nama program nomor 4,Kaligrafi,Kegiatan yang tersedia
 Program,program.daftar[3].isi,Penjelasan program nomor 4,Menulis huruf Arab dengan rapi.,Satu kalimat saja
-Program,program.mujahadah.isi,Penjelasan kegiatan mujahadah,Bersama wali santri dan warga.,Satu kalimat saja
-Program,program.jadwal.baris[0].nilai,Isi jadwal nomor 1,Belum ditetapkan,Tulis belum ditetapkan bila kosong
-Program,program.jadwal.baris[1].nilai,Isi jadwal nomor 2,Belum ditetapkan,Tulis belum ditetapkan bila kosong
-Program,program.jadwal.catatan,Catatan di bawah jadwal,Pengurus ada di TPQ.,Satu kalimat saja
-Program,program.dokumentasi.judul,Judul bagian dokumentasi,Dokumentasi kegiatan,Nama bagian di halaman
-Program,program.dokumentasi.ringkas,Ringkasan dokumentasi,Rekaman kegiatan dan kajian di YouTube TPQ.,Satu kalimat pengantar
-Program,program.dokumentasi.daftar[0].judul,Nama video nomor 1,Ujian Bersama Badko Semarang,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[0].ket,Keterangan video nomor 1,,Satu kalimat singkat
-Program,program.dokumentasi.daftar[1].judul,Nama video nomor 2,Kegiatan Santri TPQ,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[1].ket,Keterangan video nomor 2,,Satu kalimat singkat
-Program,program.dokumentasi.daftar[2].judul,Nama video nomor 3,Prestasi TPQ Al Amin,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[2].ket,Keterangan video nomor 3,,Satu kalimat singkat
-Program,program.dokumentasi.daftar[3].judul,Nama video nomor 4,Kajian Islam,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[3].ket,Keterangan video nomor 4,,Satu kalimat singkat
-Program,program.dokumentasi.daftar[4].judul,Nama video nomor 5,Amalan Salafus Shaleh Dalam Setahun,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[4].ket,Keterangan video nomor 5,,Satu kalimat singkat
-Program,program.dokumentasi.daftar[5].judul,Nama video nomor 6,Kitab Syair Alala,Judul daftar putar YouTube
-Program,program.dokumentasi.daftar[5].ket,Keterangan video nomor 6,,Satu kalimat singkat
+Program,program.mujahadah.judul,Judul kartu mujahadah,Mujahadah malam Sabtu legi,Nama kegiatan
+Program,program.mujahadah.isi,Penjelasan kegiatan mujahadah,"Bersama wali santri dan warga, kami membaca Asmaul Husna, Basmalah 786 kali, dan doa anak sholeh.",Satu kalimat saja
 Pendaftaran,pendaftaran.judul,Judul bagian Pendaftaran,Pendaftaran santri baru,Nama bagian di halaman
 Pendaftaran,pendaftaran.ringkas,Ringkasan pendaftaran,"Formulir digital disiapkan pengurus. Sementara itu, datang langsung.",Satu kalimat pengantar
-Pendaftaran,pendaftaran.status,Status pendaftaran,Segera dibuka,Contoh: Segera dibuka
-Pendaftaran,pendaftaran.formulir.isi,Keterangan formulir pendaftaran,Formulir belum tersedia.,Satu kalimat saja
 Pendaftaran,pendaftaran.formulir.tombol,Tulisan tombol formulir,Kirim formulir,Cukup dua sampai tiga kata
 Pendaftaran,pendaftaran.langkah[0].judul,Judul langkah nomor 1,Datang ke TPQ,Langkah yang bisa dilakukan
 Pendaftaran,pendaftaran.langkah[0].isi,Penjelasan langkah nomor 1,Kunjungi TPQ di Kramas.,Satu kalimat saja
@@ -74,27 +42,16 @@ Pendaftaran,pendaftaran.langkah[1].judul,Judul langkah nomor 2,Tanya langsung,La
 Pendaftaran,pendaftaran.langkah[1].isi,Penjelasan langkah nomor 2,Tanyakan langsung kepada pengurus.,Satu kalimat saja
 Pendaftaran,pendaftaran.langkah[2].judul,Judul langkah nomor 3,Ikuti kabar,Langkah yang bisa dilakukan
 Pendaftaran,pendaftaran.langkah[2].isi,Penjelasan langkah nomor 3,Kabar diumumkan lewat Instagram.,Satu kalimat saja
-Pendaftaran,pendaftaran.persyaratan.catatan,Catatan persyaratan,Menyusul.,Tulis menyusul bila belum ada
 Pendaftaran,pendaftaran.tanya.daftar[0].tanya,Pertanyaan wali santri nomor 1,Di mana lokasi TPQ?,Pertanyaan yang sering muncul
 Pendaftaran,pendaftaran.tanya.daftar[0].jawab,Jawaban pertanyaan nomor 1,"Di Kramas, Tembalang. Alamat lengkap ada di bagian Kontak.",Jawaban singkat dan jelas
 Pendaftaran,pendaftaran.tanya.daftar[1].tanya,Pertanyaan wali santri nomor 2,Metode belajarnya apa?,Pertanyaan yang sering muncul
 Pendaftaran,pendaftaran.tanya.daftar[1].jawab,Jawaban pertanyaan nomor 2,Mengikuti metode Yanbu’a standar Kudus.,Jawaban singkat dan jelas
 Pendaftaran,pendaftaran.tanya.daftar[2].tanya,Pertanyaan wali santri nomor 3,Apakah ada biaya pendaftaran?,Pertanyaan yang sering muncul
-Pendaftaran,pendaftaran.tanya.daftar[2].jawab,Jawaban pertanyaan nomor 3,Menyusul.,Jawaban singkat dan jelas
+Pendaftaran,pendaftaran.tanya.daftar[2].jawab,Jawaban pertanyaan nomor 3,,Jawaban singkat dan jelas
 Pendaftaran,pendaftaran.tanya.daftar[3].tanya,Pertanyaan wali santri nomor 4,Usia berapa anak bisa mulai?,Pertanyaan yang sering muncul
-Pendaftaran,pendaftaran.tanya.daftar[3].jawab,Jawaban pertanyaan nomor 4,Menyusul.,Jawaban singkat dan jelas
+Pendaftaran,pendaftaran.tanya.daftar[3].jawab,Jawaban pertanyaan nomor 4,,Jawaban singkat dan jelas
 Kontak,kontak.judul,Judul bagian Kontak,Kontak dan lokasi,Nama bagian di halaman
 Kontak,kontak.ringkas,Ringkasan kontak,Alamat lengkap dan saluran resmi TPQ.,Satu kalimat pengantar
-Kontak,kontak.saluran[0].nilai,Isi saluran kontak nomor 1,@tpqalaminkramasofficial,Nama akun atau kanal
-Kontak,kontak.saluran[0].catatan,Keterangan saluran nomor 1,Kabar kegiatan dan pendaftaran,Satu kalimat saja
-Kontak,kontak.saluran[1].nilai,Isi saluran kontak nomor 2,TPQ Al Amin Kramas Official,Nama akun atau kanal
-Kontak,kontak.saluran[1].catatan,Keterangan saluran nomor 2,Kanal YouTube resmi,Satu kalimat saja
-Kontak,kontak.jam.catatan,Keterangan jam layanan,Jam layanan belum ditetapkan. Pengurus dapat ditemui langsung di lokasi TPQ.,Satu atau dua kalimat
-Kontak,kontak.peta.label,Teks alamat di peta,Jl. Mulawarman Utara II No.36,Alamat singkat pada peta
-Kontak,kontak.peta.catatan,Keterangan di bawah peta,Peta dari Google Maps.,Satu kalimat saja
-Kontak,kontak.aksi.label,Tulisan tombol kontak,Daftar santri baru,Cukup dua sampai tiga kata
 Footer,footer.tutup,Kalimat penutup di footer,"Pelan-pelan, satu huruf demi satu huruf.",Satu kalimat singkat
 Footer,footer.yayasan,Kalimat penyelenggara di footer,Diselenggarakan oleh Yayasan Bustanul Ulum Al Mubarak Kramas.,Nama yayasan penyelenggara
 Foto,foto.mushaf,Keterangan foto mushaf,"Mushaf Al-Qur’an bersampul hijau berhias emas di atas rehal kayu, dengan latar karpet bermotif geometris.",Dibaca pembaca layar
-Foto,foto.ruang,Keterangan foto ruang,Interior masjid dengan lampu kuning besar dan rak kitab di tiga lengkung dinding.,Dibaca pembaca layar
-Foto,foto.tasbih,Keterangan foto tasbih,Mushaf terbuka dengan tasbih kayu di atas kain hijau.,Dibaca pembaca layar

@@ -63,13 +63,6 @@
     "tipe": "string"
   },
   {
-    "key": "situs.youtube",
-    "bagian": "Identitas",
-    "pertanyaan": "Tautan YouTube TPQ",
-    "catatan": "Diawali https://, tanpa spasi",
-    "tipe": "string"
-  },
-  {
     "key": "situs.yayasan",
     "bagian": "Identitas",
     "pertanyaan": "Nama yayasan penyelenggara",
@@ -91,20 +84,6 @@
     "tipe": "string"
   },
   {
-    "key": "hero.arab",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Tulisan Arab di halaman depan",
-    "catatan": "Satu kata Arab",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.arabArti",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Arti tulisan Arab itu",
-    "catatan": "Terjemahan singkat",
-    "tipe": "string"
-  },
-  {
     "key": "hero.utama.label",
     "bagian": "Halaman Depan",
     "pertanyaan": "Tulisan tombol utama",
@@ -114,43 +93,8 @@
   {
     "key": "hero.sekunder.label",
     "bagian": "Halaman Depan",
-    "pertanyaan": "Tulisan tombol kedua",
-    "catatan": "Tombol di sebelah utama",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.catatan.judul",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Judul kotak kecil di bawah",
-    "catatan": "Satu atau dua kata",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.catatan.isi",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Isi kotak kecil di bawah",
-    "catatan": "Penjelasan singkat judul kotak",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.fakta[0].nilai",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Isi keterangan singkat nomor 1",
-    "catatan": "Keterangan pendek di bawah tombol",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.fakta[1].nilai",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Isi keterangan singkat nomor 2",
-    "catatan": "Keterangan pendek di bawah tombol",
-    "tipe": "string"
-  },
-  {
-    "key": "hero.fakta[2].nilai",
-    "bagian": "Halaman Depan",
-    "pertanyaan": "Isi keterangan singkat nomor 3",
-    "catatan": "Keterangan pendek di bawah tombol",
+    "pertanyaan": "Tulisan tombol kedua di halaman depan",
+    "catatan": "Mengarah ke bagian Tentang",
     "tipe": "string"
   },
   {
@@ -165,34 +109,6 @@
     "bagian": "Tentang",
     "pertanyaan": "Paragraf penjelasan TPQ",
     "catatan": "Dua sampai tiga kalimat",
-    "tipe": "string"
-  },
-  {
-    "key": "tentang.fakta[0].nilai",
-    "bagian": "Tentang",
-    "pertanyaan": "Isi keterangan tentang nomor 1",
-    "catatan": "Keterangan singkat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "tentang.fakta[1].nilai",
-    "bagian": "Tentang",
-    "pertanyaan": "Isi keterangan tentang nomor 2",
-    "catatan": "Keterangan singkat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "tentang.fakta[2].nilai",
-    "bagian": "Tentang",
-    "pertanyaan": "Isi keterangan tentang nomor 3",
-    "catatan": "Keterangan singkat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "tentang.fakta[3].nilai",
-    "bagian": "Tentang",
-    "pertanyaan": "Isi keterangan tentang nomor 4",
-    "catatan": "Keterangan singkat saja",
     "tipe": "string"
   },
   {
@@ -238,13 +154,6 @@
     "tipe": "string"
   },
   {
-    "key": "tentang.tujuan.catatan",
-    "bagian": "Tentang",
-    "pertanyaan": "Keterangan tujuan pendidikan",
-    "catatan": "Tulis menyusul bila belum ada",
-    "tipe": "string"
-  },
-  {
     "key": "program.judul",
     "bagian": "Program",
     "pertanyaan": "Judul bagian Program",
@@ -256,13 +165,6 @@
     "bagian": "Program",
     "pertanyaan": "Ringkasan isi program",
     "catatan": "Satu kalimat pengantar",
-    "tipe": "string"
-  },
-  {
-    "key": "program.metode.isi",
-    "bagian": "Program",
-    "pertanyaan": "Penjelasan metode belajar",
-    "catatan": "Satu kalimat saja",
     "tipe": "string"
   },
   {
@@ -322,129 +224,17 @@
     "tipe": "string"
   },
   {
+    "key": "program.mujahadah.judul",
+    "bagian": "Program",
+    "pertanyaan": "Judul kartu mujahadah",
+    "catatan": "Nama kegiatan",
+    "tipe": "string"
+  },
+  {
     "key": "program.mujahadah.isi",
     "bagian": "Program",
     "pertanyaan": "Penjelasan kegiatan mujahadah",
     "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "program.jadwal.baris[0].nilai",
-    "bagian": "Program",
-    "pertanyaan": "Isi jadwal nomor 1",
-    "catatan": "Tulis belum ditetapkan bila kosong",
-    "tipe": "string"
-  },
-  {
-    "key": "program.jadwal.baris[1].nilai",
-    "bagian": "Program",
-    "pertanyaan": "Isi jadwal nomor 2",
-    "catatan": "Tulis belum ditetapkan bila kosong",
-    "tipe": "string"
-  },
-  {
-    "key": "program.jadwal.catatan",
-    "bagian": "Program",
-    "pertanyaan": "Catatan di bawah jadwal",
-    "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.judul",
-    "bagian": "Program",
-    "pertanyaan": "Judul bagian dokumentasi",
-    "catatan": "Nama bagian di halaman",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.ringkas",
-    "bagian": "Program",
-    "pertanyaan": "Ringkasan dokumentasi",
-    "catatan": "Satu kalimat pengantar",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[0].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 1",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[0].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 1",
-    "catatan": "Satu kalimat singkat",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[1].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 2",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[1].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 2",
-    "catatan": "Satu kalimat singkat",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[2].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 3",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[2].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 3",
-    "catatan": "Satu kalimat singkat",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[3].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 4",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[3].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 4",
-    "catatan": "Satu kalimat singkat",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[4].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 5",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[4].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 5",
-    "catatan": "Satu kalimat singkat",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[5].judul",
-    "bagian": "Program",
-    "pertanyaan": "Nama video nomor 6",
-    "catatan": "Judul daftar putar YouTube",
-    "tipe": "string"
-  },
-  {
-    "key": "program.dokumentasi.daftar[5].ket",
-    "bagian": "Program",
-    "pertanyaan": "Keterangan video nomor 6",
-    "catatan": "Satu kalimat singkat",
     "tipe": "string"
   },
   {
@@ -459,20 +249,6 @@
     "bagian": "Pendaftaran",
     "pertanyaan": "Ringkasan pendaftaran",
     "catatan": "Satu kalimat pengantar",
-    "tipe": "string"
-  },
-  {
-    "key": "pendaftaran.status",
-    "bagian": "Pendaftaran",
-    "pertanyaan": "Status pendaftaran",
-    "catatan": "Contoh: Segera dibuka",
-    "tipe": "string"
-  },
-  {
-    "key": "pendaftaran.formulir.isi",
-    "bagian": "Pendaftaran",
-    "pertanyaan": "Keterangan formulir pendaftaran",
-    "catatan": "Satu kalimat saja",
     "tipe": "string"
   },
   {
@@ -522,13 +298,6 @@
     "bagian": "Pendaftaran",
     "pertanyaan": "Penjelasan langkah nomor 3",
     "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "pendaftaran.persyaratan.catatan",
-    "bagian": "Pendaftaran",
-    "pertanyaan": "Catatan persyaratan",
-    "catatan": "Tulis menyusul bila belum ada",
     "tipe": "string"
   },
   {
@@ -602,62 +371,6 @@
     "tipe": "string"
   },
   {
-    "key": "kontak.saluran[0].nilai",
-    "bagian": "Kontak",
-    "pertanyaan": "Isi saluran kontak nomor 1",
-    "catatan": "Nama akun atau kanal",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.saluran[0].catatan",
-    "bagian": "Kontak",
-    "pertanyaan": "Keterangan saluran nomor 1",
-    "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.saluran[1].nilai",
-    "bagian": "Kontak",
-    "pertanyaan": "Isi saluran kontak nomor 2",
-    "catatan": "Nama akun atau kanal",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.saluran[1].catatan",
-    "bagian": "Kontak",
-    "pertanyaan": "Keterangan saluran nomor 2",
-    "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.jam.catatan",
-    "bagian": "Kontak",
-    "pertanyaan": "Keterangan jam layanan",
-    "catatan": "Satu atau dua kalimat",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.peta.label",
-    "bagian": "Kontak",
-    "pertanyaan": "Teks alamat di peta",
-    "catatan": "Alamat singkat pada peta",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.peta.catatan",
-    "bagian": "Kontak",
-    "pertanyaan": "Keterangan di bawah peta",
-    "catatan": "Satu kalimat saja",
-    "tipe": "string"
-  },
-  {
-    "key": "kontak.aksi.label",
-    "bagian": "Kontak",
-    "pertanyaan": "Tulisan tombol kontak",
-    "catatan": "Cukup dua sampai tiga kata",
-    "tipe": "string"
-  },
-  {
     "key": "footer.tutup",
     "bagian": "Footer",
     "pertanyaan": "Kalimat penutup di footer",
@@ -675,20 +388,6 @@
     "key": "foto.mushaf",
     "bagian": "Foto",
     "pertanyaan": "Keterangan foto mushaf",
-    "catatan": "Dibaca pembaca layar",
-    "tipe": "string"
-  },
-  {
-    "key": "foto.ruang",
-    "bagian": "Foto",
-    "pertanyaan": "Keterangan foto ruang",
-    "catatan": "Dibaca pembaca layar",
-    "tipe": "string"
-  },
-  {
-    "key": "foto.tasbih",
-    "bagian": "Foto",
-    "pertanyaan": "Keterangan foto tasbih",
     "catatan": "Dibaca pembaca layar",
     "tipe": "string"
   }

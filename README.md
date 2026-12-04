@@ -71,23 +71,25 @@ BASE_PATH=/nama-repositori SITE_URL=https://nama.github.io bun run build
 
 ## Foto
 
-Tiga foto Unsplash disimpan di `src/assets/photos/` (tidak memakai hotlink).
-Lisensi Unsplash tidak mewajibkan pencantuman kredit, jadi footer tidak memuat
-kredit fotografer. Nama berkas dan teks alternatifnya diatur di
-`src/data/site.json` pada bagian `foto`.
+Foto hero disimpan di `src/assets/photos/`, foto kartu program di
+`src/assets/program/` (tidak memakai hotlink). Lisensi Unsplash tidak
+mewajibkan pencantuman kredit, jadi footer tidak memuat kredit fotografer.
+Teks alternatif foto hero diatur di `src/data/site.json` pada bagian `foto`;
+gambar kartu program bersifat dekoratif karena judul kartu sudah menyebut
+isinya.
 
-## Peta dan YouTube
+## Peta
 
-Peta di bagian Kontak adalah sematan Google Maps tanpa kunci API. Alamat
+Peta di bagian Kontak adalah sematan OpenStreetMap tanpa kunci API. Alamat
 sematan ada di `src/data/site.json` pada `kontak.peta.embed`, tautan tempatnya
 di `kontak.peta.href`.
-
-Daftar putar YouTube di bagian Program hanya berupa tautan teks, tanpa gambar
-pratinjau dan tanpa pemutar, karena gambar pratinjau menampilkan wajah santri.
-Daftarnya ada di `program.dokumentasi.daftar`.
 
 ## Catatan
 
 Situs ini sengaja tidak memuat nomor telepon, WhatsApp, biaya, jumlah santri,
-nama pengajar, jadwal, atau kategori kelas sampai pengurus memberikan datanya.
-Gambar pratinjau video juga tidak dipakai: hanya tautan ke daftar putar.
+nama pengajar, jadwal, kategori kelas, atau jam layanan sampai pengurus
+memberikan datanya. Kekosongan itu ditandai dengan baris "Menyusul" di dalam
+tata letak, bukan dengan kalimat penjelasan.
+
+Tautan YouTube hanya ada di daftar saluran pada footer, tanpa gambar pratinjau
+dan tanpa pemutar, karena gambar pratinjau menampilkan wajah santri.

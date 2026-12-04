@@ -17,11 +17,11 @@ IA disusun dari tugas ke dalam, bukan dari struktur organisasi ke luar. Karena i
 
 | # | Bagian | Anchor | Isi | Status data |
 |---|---|---|---|---|
-| 1 | Beranda | `#beranda` | Judul, satu kalimat, 2 aksi, foto mushaf, label Yanbu'a | siap |
-| 2 | Tentang | `#tentang` | Profil, 4 fakta, 3 prinsip, tujuan | tujuan = placeholder |
-| 3 | Program & Jadwal | `#program` | 4 program, metode Yanbu'a, mujahadah, jadwal, dokumentasi | jadwal & kelas = placeholder |
-| 4 | Pendaftaran | `#pendaftaran` | Status, 3 langkah, formulir, persyaratan | formulir & syarat = placeholder |
-| 5 | Kontak & Lokasi | `#kontak` | Alamat, 2 saluran, jam, peta | jam = placeholder |
+| 1 | Beranda | `#beranda` | Judul, satu kalimat (metode, ujian, lokasi), dua aksi, foto mushaf | siap |
+| 2 | Tentang | `#tentang` | Profil singkat, 3 prinsip | siap |
+| 3 | Program & Jadwal | `#program` | 5 kartu program (carousel), baris "Menyusul" untuk jadwal, kategori, biaya, syarat | jadwal, kategori, biaya, syarat = Menyusul |
+| 4 | Pendaftaran | `#pendaftaran` | 3 langkah, panel formulir + Instagram, 4 FAQ | formulir & langkah lanjutan = Menyusul; 2 jawaban = Menyusul |
+| 5 | Kontak & Lokasi | `#kontak` | Alamat + jam layanan, 2 saluran, peta selebar wadah | jam layanan = Menyusul |
 | — | Footer | — | Penutup, tautan, kredit foto | siap |
 
 Kedalaman: 2 tingkat (halaman → bagian → blok). Tidak ada konten yatim.
@@ -29,7 +29,7 @@ Kedalaman: 2 tingkat (halaman → bagian → blok). Tidak ada konten yatim.
 ## 3. Model navigasi
 
 - **Global** — header: Tentang · Program & Jadwal · Pendaftaran · Kontak + tombol `Daftar`. Di mobile jadi `<details>` disclosure, bukan drawer.
-- **Lokal** — heading per bagian + subjudul blok (fakta, prinsip, program, jadwal, dokumentasi, langkah, persyaratan).
+- **Lokal** — heading per bagian + subjudul blok (prinsip, program, langkah, pertanyaan, alamat, saluran, peta).
 - **Utilitas** — skip link, kredit foto di footer.
 - **Kontekstual** — Pendaftaran → Kontak ("Lihat alamat"), Program → Pendaftaran, hero → kedua arah.
 
@@ -49,7 +49,7 @@ Label diambil dari bahasa wali santri, bukan istilah internal:
 1. **Scent** — label nav "Program" tidak memprediksi jadwal dan biaya. Perlu diganti "Program & Jadwal".
 2. **Findability** — empat pertanyaan teratas wali santri (biaya, usia masuk, jadwal, syarat) belum punya tempat menjawab. Tanpa itu, pengunjung menelepon atau menyerah.
 3. **Depth** — hero → pendaftaran satu klik. Lulus.
-4. **Discoverability** — dokumentasi video terkubur di tengah Program; tidak bisa dibagikan langsung.
+4. **Discoverability** — tautan YouTube hanya di footer; cukup untuk kanal, tanpa pratinjau berisi wajah santri.
 5. **Dead end** — Kontak tidak menawarkan langkah berikutnya.
 6. **Redundansi** — "Kenali TPQ" di hero mengulang nav Tentang. Disengaja: jalur kedua untuk pembaca yang tidak memakai nav.
 
@@ -62,12 +62,12 @@ Diterapkan di commit `0d621d2`.
 | Nav "Program" → "Program & Jadwal" | scent |
 | Blok ringkas 3 fakta di Beranda (metode, ujian, alamat) | findability tanpa scroll |
 | Bagian "Pertanyaan wali santri" (4 tanya, jawaban placeholder jujur) | findability tugas teratas |
-| Dokumentasi video dapat anchor sendiri `#dokumentasi` | discoverability + shareable |
+| Tautan YouTube pindah ke daftar saluran footer | discoverability tanpa pratinjau berisi wajah |
 | Tombol `Daftar` di akhir Kontak | menutup dead end |
 | `aria-label` bagian + heading yang konsisten | wayfinding |
 
 ## 7. Yang sengaja tidak diubah
 
 - Urutan bagian tetap: Beranda → Tentang → Program → Pendaftaran → Kontak. CTA hero dan nav sudah memberi jalur langsung ke Pendaftaran, jadi memindahkannya ke atas akan memutus alur perkenalan.
-- Tidak ada pencarian. Satu halaman, ~600 kata; pencarian akan gagal karena pengunjung tidak tahu istilah yang dipakai.
+- Tidak ada pencarian. Satu halaman, ~400 kata; pencarian akan gagal karena pengunjung tidak tahu istilah yang dipakai.
 - Tidak ada halaman terpisah untuk Yayasan, Pengajar, atau Galeri sampai isinya benar-benar ada — halaman kosong lebih buruk daripada bagian yang jujur menyusul.

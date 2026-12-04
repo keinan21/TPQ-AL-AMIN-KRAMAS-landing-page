@@ -1,8 +1,8 @@
 /* Hallmark · shape: Long Document · genre: playful · theme: Hum (deal 1/3, seed tpq-lpq-amin-kramas-c877·159c99fd·2026-12-02·r0) · job: sign up · draw: 159c99fd
  * hero: Stage · nav: deep green slab, wordmark left, native menu disclosure on mobile · footer: deep green colophon with photo credits, no link farm · imagery: local Unsplash plates of mushaf, mosque interior, tasbih and geometry · signature: the mushaf on a torn cream plate with an iqra sticker
  * axes: light/rounded-sans/chromatic-green · palette: deep green, cream, gold · posture: full-palette · contrast: pass · fold: pass · v2.0.0
- * waive 23: .method-band is the single accent object of the green chapter; no other accent fill exists on the page, so the 5% viewport rule is spent here on purpose */
-/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, a paper school page can slide into scrapbook clutter; kept one torn plate, one gold band and one ink chapter instead */
+ */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, a paper school page can slide into scrapbook clutter; kept one torn plate and one ink chapter instead */
 @import "tailwindcss";
 @import "./fonts.css";
 @import "./tokens.css";
