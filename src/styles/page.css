@@ -551,16 +551,19 @@ address { font-style: normal; }
 .channels {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-2xs);
   margin: 0;
   padding: 0;
   list-style: none;
+  border-top: var(--rule-hair) solid var(--color-rule);
 }
+.channel + .channel { border-top: var(--rule-hair) solid var(--color-rule); }
 .channel a {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  min-height: 44px;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-height: 3.25rem;
+  padding-block: var(--space-2xs);
   color: var(--color-accent-2);
   font-weight: 600;
   text-decoration-line: underline;
@@ -569,6 +572,12 @@ address { font-style: normal; }
   text-underline-offset: 0.2em;
 }
 .channel a:hover { text-decoration-color: var(--color-accent-2); }
+.channel-arrow {
+  color: var(--color-muted);
+  font-weight: 400;
+  text-decoration-line: none;
+  display: inline-block;
+}
 .contact-map { margin-top: var(--flow-block); }
 .contact-map h3 {
   margin-bottom: var(--space-sm);

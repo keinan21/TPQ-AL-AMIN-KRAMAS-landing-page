@@ -296,7 +296,10 @@ const jsonLd = {
               {
                 site.kontak.saluran.map((channel) => (
                   <li class="channel">
-                    <a href={channel.href} target="_blank" rel="noopener noreferrer">{channel.label}</a>
+                    <a href={channel.href} target="_blank" rel="noopener noreferrer">
+                      <span>{channel.label}</span>
+                      <span class="channel-arrow" aria-hidden="true">↗</span>
+                    </a>
                   </li>
                 ))
               }
