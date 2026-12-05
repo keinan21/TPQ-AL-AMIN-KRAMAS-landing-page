@@ -28,9 +28,14 @@ Semua kalimat, label, alamat, tautan, dan teks alternatif foto ada di
 
 ### Lewat Google Sheets (tanpa akun GitHub)
 
-Pengurus dapat mengubah teks dan foto langsung dari Google Sheet. Website
-memeriksa Sheet setiap 30 menit lewat `.github/workflows/deploy.yml`, lalu
-memperbarui `src/data/site.json` dan `src/assets/photos/` saat build.
+> **Sinkronisasi Sheet sedang dimatikan.** `deploy.yml` hanya membangun dari isi
+> repositori. Skrip `scripts/sync-content.mjs` dan `content/schema.json` tetap
+> disimpan untuk diaktifkan kembali nanti.
+
+Saat sinkronisasi aktif, pengurus dapat mengubah teks dan foto langsung dari
+Google Sheet. Website memeriksa Sheet setiap 30 menit lewat
+`.github/workflows/deploy.yml`, lalu memperbarui `src/data/site.json` dan
+`src/assets/photos/` saat build.
 
 Panduan langkah demi langkah ada di
 [`docs/panduan-pengurus.md`](docs/panduan-pengurus.md). Isi awal Sheet diambil

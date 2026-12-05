@@ -1,5 +1,11 @@
 # Panduan Mengubah Isi Website
 
+> **Status: sinkronisasi Sheet dimatikan sementara.** Website sekarang dibangun
+> langsung dari isi repositori (`src/data/site.json` untuk teks,
+> `src/assets/photos/` untuk foto). Perubahan isi untuk sementara lewat
+> pengembang. Bagian di bawah ini tetap disimpan sebagai acuan kalau
+> sinkronisasi diaktifkan lagi.
+
 Panduan untuk pengurus TPQ Al Amin Kramas. Tidak perlu akun GitHub, tidak perlu
 menginstal apa pun, dan tidak perlu menekan tombol "simpan" di website.
 
