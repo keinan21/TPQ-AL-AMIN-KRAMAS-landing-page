@@ -1,7 +1,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 html {
   scrollbar-color: var(--color-muted) var(--color-paper);
-  scroll-padding-top: calc(var(--nav-height) + var(--space-sm));
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 12px);
 }
 body {
   margin: 0;

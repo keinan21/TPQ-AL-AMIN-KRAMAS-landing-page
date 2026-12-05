@@ -163,6 +163,7 @@ address { font-style: normal; }
   line-height: 1.2;
   color: var(--color-ink);
   text-decoration: none;
+  transition: color 150ms var(--ease-out);
 }
 .panel-link:hover { color: var(--color-accent); }
 .panel-cta { width: 100%; }
@@ -264,6 +265,34 @@ address { font-style: normal; }
 .contact {
   padding-block: var(--section-pad);
   border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+/* Entrance: one fade-up per section, only when JS can observe it.
+   Garden is state-only; this is the deliberate exception, kept to a
+   single 700ms move of 14px on the section itself. */
+html.js .section {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+}
+html.js .section.is-in {
+  opacity: 1;
+  transform: none;
+}
+/* A jump lands the section at rest: no entrance playing while the page moves */
+html.js.section-jump .section { transition: none; }
+/* A deep link is already the landing view: show it at rest before the jump */
+html.js .section:target {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 /* Hero: one screen, copy and photograph on one optical centre line */
@@ -731,6 +760,7 @@ address { font-style: normal; }
   font-size: var(--text-sm);
   color: var(--color-muted);
   text-decoration-color: var(--color-rule-2);
+  transition: color 150ms var(--ease-out), text-decoration-color var(--dur-short) var(--ease-out);
 }
 .map-link:hover { color: var(--color-ink); text-decoration-color: var(--color-accent); }
 

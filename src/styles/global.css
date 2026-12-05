@@ -1,7 +1,7 @@
 /* Hallmark · shape: Long Document · genre: editorial · theme: Garden · job: sign up
  * paper: warm oat · display: Vollkorn 600 roman · body: Hanken Grotesk 400/500 oldstyle-nums · outlier: Newsreader 400 · accent: one leaf-green signal (chromatic-green 140)
- * surfaces: flat paper, 1px hairlines, moss tint band, green-ink footer band · photographs: daylight, true colour, 4px radius + hairline, no shadow · motion: state only
- * bands: program (tint-moss) + footer (green ink) · no texture, no shadow, no reveal/stagger/parallax
+ * surfaces: flat paper, 1px hairlines, moss tint band, green-ink footer band · photographs: daylight, true colour, 4px radius + hairline, no shadow · motion: state only, plus one 700ms section entrance by request
+ * bands: program (tint-moss) + footer (green ink) · no texture, no shadow, no stagger, no parallax, no reveal beyond that one entrance
  */
 @import "tailwindcss";
 @import "./fonts.css";
