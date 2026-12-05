@@ -181,9 +181,11 @@ address { font-style: normal; }
 }
 .link-quiet:hover { text-decoration-color: var(--color-accent); }
 
-/* One section template: left h2, one intro line, then content */
+/* One section template: left h2, one intro line, closed by a hairline */
 .section-head {
   margin: 0 0 var(--flow-gap);
+  padding-bottom: var(--flow-gap);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 .section-head h2 { max-width: 20ch; }
 .section-head p {
@@ -195,28 +197,37 @@ address { font-style: normal; }
 }
 .section-title { overflow-wrap: break-word; min-width: 0; }
 
-/* Sections share the same top and bottom padding */
+/* Sections share the same top and bottom padding; each closes on one hairline */
 .hero,
 .about,
 .program,
 .registration,
 .contact {
   padding-block: var(--section-pad);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 
-/* Hero */
+/* Hero: one screen, copy and photograph on one optical centre line */
 .hero {
   background-color: var(--color-paper);
+  padding-block: 0;
 }
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--gap-columns);
-  align-items: start;
+  align-items: center;
+  min-height: calc(100svh - var(--nav-height));
+  padding-block: var(--section-pad);
 }
 .hero-copy { max-width: 34rem; }
-.hero h1 { margin-bottom: var(--flow-gap); max-width: 18ch; font-size: clamp(2.25rem, 3.6vw + 0.5rem, 3.5rem); }
-.hero-lede { margin-bottom: var(--flow-block); max-width: 44ch; }
+.hero h1 {
+  margin-bottom: var(--flow-gap);
+  max-width: 15ch;
+  font-size: clamp(2.5rem, 4.6vw + 0.5rem, 4.25rem);
+  line-height: 1.02;
+}
+.hero-lede { margin-bottom: var(--flow-block); max-width: 46ch; }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -224,15 +235,17 @@ address { font-style: normal; }
   gap: var(--space-md);
 }
 .hero-media {
+  --hero-photo-h: calc(100svh - var(--nav-height) - 2 * var(--section-pad));
   justify-self: end;
-  width: 100%;
-  max-width: 30rem;
+  width: calc(var(--hero-photo-h) * 0.8);
+  max-width: 100%;
   margin: 0;
 }
 .photo-card { margin: 0; }
 .photo-card img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: var(--hero-photo-h);
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: var(--radius-card);
   outline: var(--rule-hair) solid var(--color-rule);
@@ -242,7 +255,6 @@ address { font-style: normal; }
 /* About: paper with hairline-ruled columns, no cards */
 .about {
   background-color: var(--color-paper);
-  border-top: var(--rule-hair) solid var(--color-rule);
 }
 .group-title { margin-bottom: var(--flow-gap); font-size: var(--text-xl); }
 .principles-list {
@@ -404,7 +416,6 @@ address { font-style: normal; }
 /* Registration */
 .registration {
   background-color: var(--color-paper);
-  border-top: var(--rule-hair) solid var(--color-rule);
 }
 .steps {
   display: grid;
@@ -489,7 +500,6 @@ address { font-style: normal; }
 /* Contact: two rows, equal blocks, full-width map */
 .contact {
   background-color: var(--color-paper);
-  border-top: var(--rule-hair) solid var(--color-rule);
 }
 .contact-grid {
   display: grid;
@@ -566,7 +576,17 @@ address { font-style: normal; }
   padding: var(--space-lg);
   text-align: center;
   color: var(--color-muted);
-  font-size: var(--text-sm);
+  font-family: var(--font-outlier);
+  font-size: var(--text-md);
+  background-color: var(--color-paper-2);
+}
+.map-fallback::before {
+  content: "";
+  position: absolute;
+  inset: var(--space-md);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  pointer-events: none;
 }
 .map-frame iframe { position: relative; display: block; width: 100%; height: 100%; border: 0; }
 .map-frame:focus-within { outline: 2px solid var(--color-focus); outline-offset: 2px; }
@@ -641,7 +661,8 @@ address { font-style: normal; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: var(--flow-block); }
   .hero-copy { max-width: 38rem; }
   .hero h1 { max-width: 16ch; }
-  .hero-media { justify-self: start; max-width: 30rem; }
+  .hero-media { justify-self: start; width: 100%; max-width: 30rem; }
+  .photo-card img { height: auto; aspect-ratio: 4 / 5; }
   .principles-list { grid-template-columns: minmax(0, 1fr); }
   .carousel-track {
     grid-auto-columns: 100%;
