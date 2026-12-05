@@ -105,7 +105,6 @@ address { font-style: normal; }
 }
 .nav-menu summary::-webkit-details-marker { display: none; }
 .menu-close { display: none; }
-.nav-menu:not([open]) .nav-panel { display: none; }
 .nav-menu[open] .menu-open { display: none; }
 .nav-menu[open] .menu-close { display: inline; }
 /* The open menu is a sheet: full screen under the bar, no frame, no rules */
@@ -122,6 +121,22 @@ address { font-style: normal; }
   overscroll-behavior: contain;
   background-color: var(--color-paper);
   color: var(--color-ink);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition:
+    opacity var(--dur-sheet) var(--ease-sheet),
+    transform var(--dur-sheet) var(--ease-sheet),
+    visibility 0s linear var(--dur-sheet);
+}
+.nav-menu[open] .nav-panel {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--dur-sheet) var(--ease-sheet),
+    transform var(--dur-sheet) var(--ease-sheet),
+    visibility 0s;
 }
 .panel-ornament {
   position: absolute;
@@ -288,6 +303,8 @@ html.js .section:target {
   transition: none;
 }
 @media (prefers-reduced-motion: reduce) {
+  .nav-panel,
+  .nav-menu[open] .nav-panel { transition: none; }
   html.js .section {
     opacity: 1;
     transform: none;
