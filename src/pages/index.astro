@@ -460,15 +460,23 @@ const jsonLd = {
   <script>
     const menu = document.querySelector(".nav-menu");
     if (menu instanceof HTMLDetailsElement) {
+      const page = [document.querySelector("main"), document.querySelector(".footer")];
+      const setPageInert = (on) => {
+        for (const el of page) if (el instanceof HTMLElement) el.toggleAttribute("inert", on);
+      };
       menu.addEventListener("click", (event) => {
         const target = event.target;
         if (target instanceof Element && target.closest("a")) menu.open = false;
       });
+      menu.addEventListener("toggle", () => setPageInert(menu.open));
       document.addEventListener("keydown", (event) => {
         if (event.key === "Escape" && menu.open) {
           menu.open = false;
           menu.querySelector("summary")?.focus();
         }
+      });
+      window.addEventListener("resize", () => {
+        if (menu.open && getComputedStyle(menu).display === "none") menu.open = false;
       });
     }
 
