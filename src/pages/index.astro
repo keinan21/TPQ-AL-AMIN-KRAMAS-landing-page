@@ -11,6 +11,8 @@ import kaligrafi from "../assets/program/kaligrafi.jpg";
 import mujahadah from "../assets/program/mujahadah.jpg";
 import ruangBelajar from "../assets/photos/ruang-belajar.jpg";
 // ruang-belajar.jpg: Unsplash photo-1744957280831-8d30f63914b8 (Defrino Maasy), cropped to 2048x1366.
+import pauseIcon from "@phosphor-icons/core/assets/regular/pause.svg?raw";
+import playIcon from "@phosphor-icons/core/assets/regular/play.svg?raw";
 import bookOpenText from "@phosphor-icons/core/assets/regular/book-open-text.svg?raw";
 import sealCheck from "@phosphor-icons/core/assets/regular/seal-check.svg?raw";
 import musicNotes from "@phosphor-icons/core/assets/regular/music-notes.svg?raw";
@@ -202,40 +204,50 @@ const jsonLd = {
           <p>{site.program.ringkas}</p>
         </header>
 
-        <div class="carousel-controls">
-          <button type="button" class="carousel-btn" data-carousel-prev aria-label="Program sebelumnya" aria-controls="program-track">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7" /></svg>
-          </button>
-          <button type="button" class="carousel-btn" data-carousel-next aria-label="Program berikutnya" aria-controls="program-track">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
-          </button>
-        </div>
+        <div class="program-stage" data-marquee-root>
+          <div class="marquee-controls">
+            <button
+              type="button"
+              class="marquee-toggle"
+              data-marquee-toggle
+              aria-pressed="false"
+              aria-controls="program-track"
+              aria-label="Hentikan gerakan program"
+            >
+              <span class="icon" data-icon="pause" aria-hidden="true" set:html={icon(pauseIcon)} />
+              <span class="icon" data-icon="play" aria-hidden="true" set:html={icon(playIcon)} />
+            </button>
+          </div>
 
-        <div class="carousel-frame">
-          <ul class="carousel-track" id="program-track" data-carousel tabindex="0" aria-label="Program dan kegiatan TPQ">
-            {
-              programCards.map((card, i) => (
-                <li class="program-card">
-                  <div class="program-card-media">
-                    <Image
-                      src={programImages[card.gambar]}
-                      alt=""
-                      widths={[360, 560, 720]}
-                      sizes="(max-width: 60rem) 90vw, 30vw"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="program-card-body">
-                    <h3>
-                      <span class="icon" aria-hidden="true" set:html={icon(programIcons[i])} />
-                      <span>{card.judul}</span>
-                    </h3>
-                    <p>{card.isi}</p>
-                  </div>
-                </li>
-              ))
-            }
-          </ul>
+          <div class="marquee">
+            <ul class="marquee-track" id="program-track" tabindex="0" aria-label="Program dan kegiatan TPQ">
+              {
+                [...programCards, ...programCards].map((card, i) => {
+                  const clone = i >= programCards.length;
+                  return (
+                    <li class="program-card" aria-hidden={clone ? "true" : undefined}>
+                      <div class="program-card-media">
+                        <Image
+                          src={programImages[card.gambar]}
+                          alt=""
+                          widths={[360, 560, 720]}
+                          sizes="(max-width: 60rem) 78vw, 30vw"
+                          loading="lazy"
+                        />
+                      </div>
+                      <div class="program-card-body">
+                        <h3>
+                          <span class="icon" aria-hidden="true" set:html={icon(programIcons[i % programCards.length])} />
+                          <span>{card.judul}</span>
+                        </h3>
+                        <p>{card.isi}</p>
+                      </div>
+                    </li>
+                  );
+                })
+              }
+            </ul>
+          </div>
         </div>
 
         <dl class="pending">
@@ -458,37 +470,15 @@ const jsonLd = {
       });
     }
 
-    const track = document.querySelector("[data-carousel]");
-    const prev = document.querySelector("[data-carousel-prev]");
-    const next = document.querySelector("[data-carousel-next]");
-    if (track instanceof HTMLElement && prev instanceof HTMLButtonElement && next instanceof HTMLButtonElement) {
-      const step = () => {
-        const card = track.querySelector(".program-card");
-        const gap = Number.parseFloat(getComputedStyle(track).columnGap) || 0;
-        return card ? card.getBoundingClientRect().width + gap : track.clientWidth;
-      };
-      const sync = () => {
-        const max = track.scrollWidth - track.clientWidth - 2;
-        prev.disabled = track.scrollLeft <= 0;
-        next.disabled = track.scrollLeft >= max;
-        if (window.matchMedia("(min-width: 60.01rem)").matches) {
-          track.style.setProperty("--fade-left", track.scrollLeft > 4 ? "48px" : "0px");
-          track.style.setProperty("--fade-right", track.scrollLeft > 4 && track.scrollLeft < max ? "48px" : "0px");
-        } else {
-          track.style.removeProperty("--fade-left");
-          track.style.removeProperty("--fade-right");
-        }
-      };
-      prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
-      next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
-      track.addEventListener("keydown", (event) => {
-        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-        event.preventDefault();
-        track.scrollBy({ left: event.key === "ArrowRight" ? step() : -step(), behavior: "smooth" });
+    const stage = document.querySelector("[data-marquee-root]");
+    const toggle = document.querySelector("[data-marquee-toggle]");
+    if (stage instanceof HTMLElement && toggle instanceof HTMLButtonElement) {
+      toggle.addEventListener("click", () => {
+        const paused = stage.dataset.paused === "true";
+        stage.dataset.paused = paused ? "false" : "true";
+        toggle.setAttribute("aria-pressed", paused ? "false" : "true");
+        toggle.setAttribute("aria-label", paused ? "Hentikan gerakan program" : "Lanjutkan gerakan program");
       });
-      track.addEventListener("scroll", sync, { passive: true });
-      window.addEventListener("resize", sync);
-      sync();
     }
   </script>
 </Base>

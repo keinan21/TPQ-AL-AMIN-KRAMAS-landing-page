@@ -360,108 +360,107 @@ address { font-style: normal; }
 .program h2,
 .program h3 { color: var(--color-ink); }
 .program .section-head p { color: var(--color-ink-2); }
-.carousel-controls {
+/* Program marquee: real cards on the moss band, one slow continuous pass */
+.program-stage {
+  --marquee-dur: 52s;
+  margin-bottom: var(--flow-block);
+}
+.marquee-controls {
   display: flex;
   justify-content: flex-end;
-  gap: var(--space-xs);
   margin-bottom: var(--space-sm);
 }
-.carousel-btn {
+.marquee-toggle {
   display: grid;
-  place-content: center;
+  place-items: center;
   width: 44px;
   height: 44px;
   padding: 0;
-  background: transparent;
+  background-color: var(--color-paper);
   border: var(--rule-hair) solid var(--color-rule-2);
   border-radius: var(--radius-pill);
   color: var(--color-ink);
-  font-size: var(--text-lg);
-  line-height: 1;
   cursor: pointer;
   transition: background-color var(--dur-short) var(--ease-out);
 }
-.carousel-btn:hover { background-color: var(--color-paper-2); }
-.carousel-btn:active { background-color: var(--color-paper-3); }
-.carousel-btn:disabled {
-  color: var(--color-muted);
-  border-color: var(--color-rule);
-  background-color: transparent;
-  cursor: default;
+.marquee-toggle:hover { background-color: var(--color-paper-2); }
+.marquee-toggle:active { background-color: var(--color-paper-3); }
+.marquee-toggle .icon { width: 18px; height: 18px; color: currentColor; }
+.marquee-toggle [data-icon="play"] { display: none; }
+.program-stage[data-paused="true"] .marquee-toggle [data-icon="play"] { display: flex; }
+.program-stage[data-paused="true"] .marquee-toggle [data-icon="pause"] { display: none; }
+
+.marquee {
+  container-type: inline-size;
+  overflow: hidden;
 }
-.carousel-btn svg { width: 20px; height: 20px; }
-.carousel-frame {
-  position: relative;
-  border-radius: var(--radius-card);
-}
-.carousel-frame:has(.carousel-track:focus-visible) {
-  outline: 2px solid var(--color-accent);
+.marquee:has(.marquee-track:focus-visible) {
+  outline: 2px solid var(--color-focus);
   outline-offset: 6px;
 }
-.carousel-track:focus-visible { outline: none; }
-.carousel-track {
-  --fade-left: 48px;
-  --fade-right: 48px;
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: calc((100% - 2 * var(--gap-columns)) / 3);
-  gap: var(--gap-columns);
+.marquee-track:focus-visible { outline: none; }
+.marquee-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
   margin: 0;
-  padding: 0 0 var(--space-xs);
+  padding: 0;
   list-style: none;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-accent) transparent;
-  /* Opaque stops: only the alpha channel matters for the mask. */
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent 0,
-    var(--color-ink) var(--fade-left),
-    var(--color-ink) calc(100% - var(--fade-right)),
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    to right,
-    transparent 0,
-    var(--color-ink) var(--fade-left),
-    var(--color-ink) calc(100% - var(--fade-right)),
-    transparent 100%
-  );
+  animation: marquee-pass var(--marquee-dur) linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track,
+.program-stage[data-paused="true"] .marquee-track {
+  animation-play-state: paused;
+}
+/* Two identical halves, one gap per card: -50% lands exactly on the seam */
+@keyframes marquee-pass {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 .program-card {
+  flex: 0 0 calc((100cqi - 2 * var(--gap-columns)) / 3);
   display: flex;
   flex-direction: column;
-  height: 100%;
-  scroll-snap-align: start;
-  background: transparent;
+  margin-inline-end: var(--gap-columns);
+  background-color: var(--color-paper);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-radius: var(--radius-card);
+  overflow: hidden;
 }
 .program-card-media {
+  flex: none;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: var(--radius-card);
 }
 .program-card-media img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: var(--radius-card);
-  outline: var(--rule-hair) solid var(--color-rule);
-  outline-offset: -1px;
 }
 .program-card-body {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
   flex: 1;
-  padding: var(--space-md) 0 0;
+  padding: var(--space-lg);
 }
 .program-card h3 { font-size: var(--text-lg); }
 .program-card p {
   margin-top: var(--space-2xs);
   color: var(--color-ink-2);
   font-size: var(--text-md);
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-accent) transparent;
+  }
+  .marquee-track { animation: none; }
+  .marquee-track > [aria-hidden="true"] { display: none; }
+  .program-card { scroll-snap-align: start; }
+  .marquee-controls { display: none; }
 }
 /* Placeholder slots: one pattern for every missing fact */
 .pending {
@@ -774,12 +773,7 @@ address { font-style: normal; }
   .principle:nth-of-type(1) { grid-column: 1 / span 4; grid-row: 2; }
   .principle:nth-of-type(2) { grid-column: 5 / span 4; grid-row: 2; }
   .principle:nth-of-type(3) { grid-column: 9 / span 4; grid-row: 2; }
-  .carousel-track {
-    grid-auto-columns: 100%;
-    gap: var(--space-sm);
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
+  .program-card { flex-basis: min(76cqi, 18rem); }
   .steps { grid-template-columns: minmax(0, 1fr); gap: var(--flow-gap); }
   .faq-list { grid-template-columns: minmax(0, 1fr); }
   .contact-grid { grid-template-columns: minmax(0, 1fr); }
