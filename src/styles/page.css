@@ -284,42 +284,62 @@ address { font-style: normal; }
   outline-offset: -1px;
 }
 
-/* About: paper, one wide photograph, then hairline-ruled columns */
+/* About: one bento of flat tinted wells, no borders, no shadows */
 .about {
   background-color: var(--color-paper);
 }
-.about .section-head p {
-  max-width: 58ch;
-  font-size: var(--text-body);
-  line-height: 1.6;
-}
-.about-photo { margin: 0 0 var(--flow-block); }
-.about-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 6;
-  object-fit: cover;
-  border-radius: var(--radius-card);
-  outline: var(--rule-hair) solid var(--color-rule);
-  outline-offset: -1px;
-}
-.group-title { margin-bottom: var(--flow-gap); font-size: var(--text-xl); }
-.principles-list {
+.about-bento {
+  --bento-gap: 20px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--gap-columns);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--bento-gap);
   align-items: stretch;
+}
+.tile {
+  min-width: 0;
   margin: 0;
+  padding: var(--space-lg);
+  border-radius: var(--radius-card);
+  background-color: var(--color-paper-2);
+}
+.about-lead {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  grid-column: 1 / span 5;
+  grid-row: 1 / span 2;
+  font-size: var(--text-lead);
+  line-height: 1.5;
+  color: var(--color-ink-2);
+  text-wrap: pretty;
+}
+.about-photo {
+  position: relative;
+  grid-column: 6 / -1;
+  grid-row: 1 / span 2;
+  min-height: clamp(320px, 32vw, 460px);
   padding: 0;
-  list-style: none;
+  overflow: hidden;
+  background-color: transparent;
 }
-.slip + .slip {
-  padding-left: var(--gap-columns);
-  border-left: var(--rule-hair) solid var(--color-rule);
+.about-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.slip-icon { display: flex; margin-bottom: var(--space-md); }
-.slip h4 { margin-bottom: var(--space-xs); font-size: var(--text-title); }
-.slip p { color: var(--color-ink-2); font-size: var(--text-md); }
+.principle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.principle:nth-of-type(1) { grid-column: 1 / span 4; grid-row: 3; }
+.principle:nth-of-type(2) { grid-column: 5 / span 4; grid-row: 3; }
+.principle:nth-of-type(3) { grid-column: 9 / span 4; grid-row: 3; }
+.principle-icon { display: flex; width: 24px; height: 24px; margin-bottom: var(--space-2xs); }
+.principle h4 { font-size: var(--text-title); }
+.principle p { color: var(--color-ink-2); font-size: var(--text-md); }
 
 /* Program: the moss band, ink text */
 .program {
@@ -736,13 +756,24 @@ address { font-style: normal; }
   .hero-ornament { display: none; }
   .hero-media { justify-self: start; width: 100%; max-width: 30rem; }
   .photo-card img { height: auto; aspect-ratio: 4 / 5; }
-  .principles-list { grid-template-columns: minmax(0, 1fr); }
-  .slip + .slip {
-    padding-left: 0;
-    padding-top: var(--flow-gap);
-    border-left: 0;
-    border-top: var(--rule-hair) solid var(--color-rule);
+  .about-bento {
+    --bento-gap: 16px;
   }
+  .about-lead {
+    display: block;
+    grid-column: 1 / span 6;
+    grid-row: 1;
+    font-size: var(--text-body);
+    line-height: 1.6;
+  }
+  .about-photo {
+    grid-column: 7 / -1;
+    grid-row: 1;
+    min-height: 0;
+  }
+  .principle:nth-of-type(1) { grid-column: 1 / span 4; grid-row: 2; }
+  .principle:nth-of-type(2) { grid-column: 5 / span 4; grid-row: 2; }
+  .principle:nth-of-type(3) { grid-column: 9 / span 4; grid-row: 2; }
   .carousel-track {
     grid-auto-columns: 100%;
     gap: var(--space-sm);
@@ -757,6 +788,18 @@ address { font-style: normal; }
 }
 @media (max-width: 40rem) {
   .hero-media { max-width: 100%; }
+  .about-bento { grid-template-columns: minmax(0, 1fr); }
+  .about-lead,
+  .about-photo,
+  .principle,
+  .principle:nth-of-type(1),
+  .principle:nth-of-type(2),
+  .principle:nth-of-type(3) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+  .about-photo { aspect-ratio: 3 / 2; }
+  .about-photo img { position: static; display: block; height: 100%; }
   .footer-ornament {
     position: absolute;
     right: var(--gutter);

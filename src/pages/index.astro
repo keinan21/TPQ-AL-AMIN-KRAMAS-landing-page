@@ -10,7 +10,7 @@ import rebana from "../assets/program/rebana.jpg";
 import kaligrafi from "../assets/program/kaligrafi.jpg";
 import mujahadah from "../assets/program/mujahadah.jpg";
 import ruangBelajar from "../assets/photos/ruang-belajar.jpg";
-// ruang-belajar.jpg: Unsplash photo-1652958947028-d7237da021da (Slash Light), cropped to 2400x900.
+// ruang-belajar.jpg: Unsplash photo-1744957280831-8d30f63914b8 (Defrino Maasy), cropped to 2048x1366.
 import bookOpenText from "@phosphor-icons/core/assets/regular/book-open-text.svg?raw";
 import sealCheck from "@phosphor-icons/core/assets/regular/seal-check.svg?raw";
 import musicNotes from "@phosphor-icons/core/assets/regular/music-notes.svg?raw";
@@ -159,32 +159,32 @@ const jsonLd = {
       <div class="shell">
         <header class="section-head">
           <h2 class="section-title" id="tentang-title">{site.tentang.judul}</h2>
-          <p>{site.tentang.paragraf}</p>
         </header>
 
-        <figure class="about-photo">
-          <Image
-            src={ruangBelajar}
-            alt=""
-            widths={[480, 720, 960, 1200, 1440]}
-            sizes="(max-width: 60rem) 92vw, calc(100vw - 128px)"
-            loading="lazy"
-          />
-        </figure>
+        <div class="about-bento">
+          <p class="tile about-lead">{site.tentang.paragraf}</p>
 
-        <div class="principles">
-          <h3 class="group-title">{site.tentang.prinsipJudul}</h3>
-          <ul class="principles-list">
-            {
-              site.tentang.prinsip.map((item, i) => (
-                <li class="slip">
-                  <span class="icon slip-icon" aria-hidden="true" set:html={icon(principleIcons[i])} />
-                  <h4>{item.judul}</h4>
-                  <p>{item.isi}</p>
-                </li>
-              ))
-            }
-          </ul>
+          <figure class="tile about-photo">
+            <Image
+              src={ruangBelajar}
+              alt=""
+              widths={[480, 720, 960, 1200, 1440]}
+              sizes="(min-width: 98rem) 760px, (max-width: 60rem) 92vw, 52vw"
+              loading="lazy"
+            />
+          </figure>
+
+          <h3 class="visually-hidden">{site.tentang.prinsipJudul}</h3>
+
+          {
+            site.tentang.prinsip.map((item, i) => (
+              <article class="tile principle">
+                <span class="icon principle-icon" aria-hidden="true" set:html={icon(principleIcons[i])} />
+                <h4>{item.judul}</h4>
+                <p>{item.isi}</p>
+              </article>
+            ))
+          }
         </div>
       </div>
     </section>
