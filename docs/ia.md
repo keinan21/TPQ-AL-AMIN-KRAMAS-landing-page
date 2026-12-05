@@ -22,7 +22,7 @@ IA disusun dari tugas ke dalam, bukan dari struktur organisasi ke luar. Karena i
 | 3 | Program & Jadwal | `#program` | 5 kartu program (carousel), baris "Menyusul" untuk jadwal, kategori, biaya, syarat | jadwal, kategori, biaya, syarat = Menyusul |
 | 4 | Pendaftaran | `#pendaftaran` | 3 langkah, panel formulir + Instagram, 4 FAQ | formulir & langkah lanjutan = Menyusul; 2 jawaban = Menyusul |
 | 5 | Kontak & Lokasi | `#kontak` | Alamat + jam layanan, 2 saluran, peta selebar wadah | jam layanan = Menyusul |
-| — | Footer | — | Penutup, tautan, kredit foto | siap |
+| — | Footer | — | Penutup, tautan halaman dan saluran | siap |
 
 Kedalaman: 2 tingkat (halaman → bagian → blok). Tidak ada konten yatim.
 
@@ -30,7 +30,7 @@ Kedalaman: 2 tingkat (halaman → bagian → blok). Tidak ada konten yatim.
 
 - **Global** — header: Tentang · Program & Jadwal · Pendaftaran · Kontak + tombol `Daftar`. Di mobile jadi `<details>` disclosure, bukan drawer.
 - **Lokal** — heading per bagian + subjudul blok (prinsip, program, langkah, pertanyaan, alamat, saluran, peta).
-- **Utilitas** — skip link, kredit foto di footer.
+- **Utilitas** — skip link.
 - **Kontekstual** — Pendaftaran → Kontak ("Lihat alamat"), Program → Pendaftaran, hero → kedua arah.
 
 ## 4. Taksonomi dan label

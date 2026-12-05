@@ -44,7 +44,7 @@ Aturan penting:
 3. Salin tautan foto.
 4. Buka **Sheet foto**, tempel tautan itu di kolom **Tautan Foto** (kolom lama
    bernama "Tautan Drive" tetap terbaca) pada baris
-   foto yang ingin diganti (`mushaf`, `ruang`, atau `tasbih`).
+   foto yang ingin diganti (`mushaf`).
 5. Tunggu paling lama 30 menit, lalu muat ulang website.
 
 Foto harus berjenis JPG, PNG, atau WebP. Foto yang terlalu besar akan

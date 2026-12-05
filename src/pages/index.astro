@@ -78,7 +78,7 @@ const jsonLd = {
             {
               site.nav.links.map((link) => (
                 <li>
-                  <a class="panel-link" href={link.href}>{link.label}</a>
+                  <a class="panel-link" href={link.href}><span>{link.label}</span></a>
                 </li>
               ))
             }
@@ -179,7 +179,7 @@ const jsonLd = {
           </ul>
         </div>
 
-        <dl class="pending pending--dark">
+        <dl class="pending">
           <div class="pending-row">
             <dt>Jadwal kegiatan</dt>
             <dd>Menyusul</dd>
@@ -394,8 +394,13 @@ const jsonLd = {
         const max = track.scrollWidth - track.clientWidth - 2;
         prev.disabled = track.scrollLeft <= 0;
         next.disabled = track.scrollLeft >= max;
-        track.style.setProperty("--fade-left", track.scrollLeft > 4 ? "56px" : "0px");
-        track.style.setProperty("--fade-right", track.scrollLeft >= max ? "0px" : "56px");
+        if (window.matchMedia("(min-width: 60.01rem)").matches) {
+          track.style.setProperty("--fade-left", track.scrollLeft > 4 ? "48px" : "0px");
+          track.style.setProperty("--fade-right", track.scrollLeft > 4 && track.scrollLeft < max ? "48px" : "0px");
+        } else {
+          track.style.removeProperty("--fade-left");
+          track.style.removeProperty("--fade-right");
+        }
       };
       prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
       next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
