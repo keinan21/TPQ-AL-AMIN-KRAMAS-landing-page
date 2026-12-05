@@ -181,6 +181,30 @@ address { font-style: normal; }
 }
 .link-quiet:hover { text-decoration-color: var(--color-accent); }
 
+/* Icons: Phosphor regular, in quiet ink, never a control */
+.icon {
+  display: inline-flex;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--color-ink-2);
+}
+.icon svg { display: block; width: 100%; height: 100%; }
+.program-card h3,
+.slip h4 {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+.program-card h3 .icon,
+.slip h4 .icon { margin-top: 0.12em; }
+.channel-label { display: inline-flex; align-items: center; gap: var(--space-xs); }
+
+/* Ornaments: one drawn object each, hairline only, never a pattern */
+.ornament { pointer-events: none; }
+.ornament svg { display: block; width: 100%; height: 100%; }
+.ornament svg * { vector-effect: non-scaling-stroke; }
+
 /* One section template: left h2, one intro line, closed by a hairline */
 .section-head {
   margin: 0 0 var(--flow-gap);
@@ -213,6 +237,7 @@ address { font-style: normal; }
   padding-block: 0;
 }
 .hero-grid {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--gap-columns);
@@ -220,7 +245,7 @@ address { font-style: normal; }
   min-height: calc(100svh - var(--nav-height));
   padding-block: var(--section-pad);
 }
-.hero-copy { max-width: 34rem; }
+.hero-copy { position: relative; max-width: 34rem; }
 .hero h1 {
   margin-bottom: var(--flow-gap);
   max-width: 15ch;
@@ -233,6 +258,15 @@ address { font-style: normal; }
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-md);
+}
+.hero-ornament {
+  position: absolute;
+  top: calc(100% + var(--space-md));
+  right: 0;
+  width: 96px;
+  height: 96px;
+  color: var(--color-rule-2);
+  opacity: 0.4;
 }
 .hero-media {
   --hero-photo-h: calc(100svh - var(--nav-height) - 2 * var(--section-pad));
@@ -274,8 +308,19 @@ address { font-style: normal; }
 
 /* Program: the moss band, ink text */
 .program {
+  position: relative;
+  overflow: hidden;
   background-color: var(--tint-moss);
   color: var(--color-ink);
+}
+.program-ornament {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--gutter);
+  width: clamp(132px, 12vw, 156px);
+  aspect-ratio: 1;
+  color: var(--color-ink);
+  opacity: 0.1;
 }
 .program h2,
 .program h3 { color: var(--color-ink); }
@@ -602,6 +647,7 @@ address { font-style: normal; }
 
 /* Footer: the green-ink band, oat text, pale-leaf accents */
 .footer {
+  position: relative;
   padding-block: var(--section-pad) var(--space-xl);
   background-color: var(--color-ink);
   color: var(--color-paper);
@@ -651,8 +697,19 @@ address { font-style: normal; }
   text-decoration-color: color-mix(in oklab, var(--color-accent-2) 45%, transparent);
 }
 .footer-links a:hover { text-decoration-color: var(--color-accent-2); }
+.footer-ornament {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-xl);
+  color: var(--color-accent-2);
+  opacity: 0.4;
+}
+.footer-ornament svg { width: 100px; height: auto; }
 
 /* Small screens */
+@media (max-width: 64rem) {
+  .program-ornament { display: none; }
+}
 @media (max-width: 60rem) {
   .nav-inner { grid-template-columns: minmax(0, 1fr) auto; }
   .nav-desktop,
@@ -661,6 +718,7 @@ address { font-style: normal; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: var(--flow-block); }
   .hero-copy { max-width: 38rem; }
   .hero h1 { max-width: 16ch; }
+  .hero-ornament { display: none; }
   .hero-media { justify-self: start; width: 100%; max-width: 30rem; }
   .photo-card img { height: auto; aspect-ratio: 4 / 5; }
   .principles-list { grid-template-columns: minmax(0, 1fr); }
@@ -678,6 +736,13 @@ address { font-style: normal; }
 }
 @media (max-width: 40rem) {
   .hero-media { max-width: 100%; }
+  .footer-ornament {
+    position: absolute;
+    right: var(--gutter);
+    bottom: var(--space-lg);
+    margin-top: 0;
+  }
+  .footer-ornament svg { width: 84px; }
   .pending dt { font-size: var(--text-sm); }
   .form-panel { padding: var(--space-md); }
   .form-panel .btn { width: 100%; }

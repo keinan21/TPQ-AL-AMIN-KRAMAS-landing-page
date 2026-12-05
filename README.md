@@ -84,6 +84,11 @@ Peta di bagian Kontak adalah sematan OpenStreetMap tanpa kunci API. Alamat
 sematan ada di `src/data/site.json` pada `kontak.peta.embed`, tautan tempatnya
 di `kontak.peta.href`.
 
+## Kredit
+
+Ikon antarmuka dari [Phosphor Icons](https://phosphoricons.com) oleh Phosphor
+Icons, lisensi MIT.
+
 ## Catatan
 
 Situs ini sengaja tidak memuat nomor telepon, WhatsApp, biaya, jumlah santri,
