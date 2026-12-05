@@ -79,3 +79,8 @@ Lakukan sekali untuk masing-masing Sheet (teks dan foto):
 Kalau salah satu variabel dikosongkan, bagian itu dilewati dan isi lama tetap
 dipakai. Isi awal kedua Sheet bisa diambil dari berkas `content/seed-teks.csv`
 dan `content/seed-foto.csv` di repositori.
+
+Untuk menempel isi awal ke Google Sheets tanpa salah kolom, pakai
+`content/seed-teks.tsv`: buka berkas itu, salin seluruh isinya, lalu tempel di
+sel **A1** pada tab yang sudah dikosongkan. Berkas `.tsv` memisahkan kolom
+dengan tab, jadi setiap nilai masuk ke kolomnya sendiri.
