@@ -220,9 +220,10 @@ const jsonLd = {
           </div>
 
           <div class="marquee">
+            <div class="marquee-clip">
             <ul class="marquee-track" id="program-track" tabindex="0" aria-label="Program dan kegiatan TPQ">
               {
-                [...programCards, ...programCards].map((card, i) => {
+                programCards.concat(programCards).map((card, i) => {
                   const clone = i >= programCards.length;
                   return (
                     <li class="program-card" aria-hidden={clone ? "true" : undefined}>
@@ -247,6 +248,7 @@ const jsonLd = {
                 })
               }
             </ul>
+            </div>
           </div>
         </div>
 

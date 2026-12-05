@@ -22,6 +22,7 @@
   --font-display: "Vollkorn", ui-serif, Georgia, serif; --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "Newsreader", ui-serif, Georgia, serif;
   --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --mask-opaque: #000;
   --tracking-display: -0.012em; --display-weight: 600;
 
   --radius-input: 4px;

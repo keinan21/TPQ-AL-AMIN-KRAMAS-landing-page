@@ -259,8 +259,8 @@ address { font-style: normal; }
 }
 .hero-ornament {
   position: absolute;
-  top: calc(100% + var(--space-md));
-  right: 0;
+  top: calc(100% + var(--space-lg));
+  left: 0;
   width: 96px;
   height: 96px;
   color: var(--color-rule-2);
@@ -385,6 +385,7 @@ address { font-style: normal; }
 }
 .marquee-toggle:hover { background-color: var(--color-paper-2); }
 .marquee-toggle:active { background-color: var(--color-paper-3); }
+.marquee-toggle:disabled { opacity: 0.45; cursor: not-allowed; }
 .marquee-toggle .icon { width: 18px; height: 18px; color: currentColor; }
 .marquee-toggle [data-icon="play"] { display: none; }
 .program-stage[data-paused="true"] .marquee-toggle [data-icon="play"] { display: flex; }
@@ -392,7 +393,11 @@ address { font-style: normal; }
 
 .marquee {
   container-type: inline-size;
+}
+.marquee-clip {
   overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, var(--mask-opaque) 3rem, var(--mask-opaque) calc(100% - 3rem), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, var(--mask-opaque) 3rem, var(--mask-opaque) calc(100% - 3rem), transparent 100%);
 }
 .marquee:has(.marquee-track:focus-visible) {
   outline: 2px solid var(--color-focus);
@@ -450,12 +455,14 @@ address { font-style: normal; }
   font-size: var(--text-md);
 }
 @media (prefers-reduced-motion: reduce) {
-  .marquee {
+  .marquee-clip {
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
     scrollbar-width: thin;
     scrollbar-color: var(--color-accent) transparent;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
   .marquee-track { animation: none; }
   .marquee-track > [aria-hidden="true"] { display: none; }
