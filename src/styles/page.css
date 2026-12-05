@@ -190,14 +190,12 @@ address { font-style: normal; }
   color: var(--color-ink-2);
 }
 .icon svg { display: block; width: 100%; height: 100%; }
-.program-card h3,
-.slip h4 {
+.program-card h3 {
   display: flex;
   align-items: flex-start;
   gap: var(--space-xs);
 }
-.program-card h3 .icon,
-.slip h4 .icon { margin-top: 0.12em; }
+.program-card h3 .icon { margin-top: 0.12em; }
 .channel-label { display: inline-flex; align-items: center; gap: var(--space-xs); }
 
 /* Ornaments: one drawn object each, hairline only, never a pattern */
@@ -286,23 +284,40 @@ address { font-style: normal; }
   outline-offset: -1px;
 }
 
-/* About: paper with hairline-ruled columns, no cards */
+/* About: paper, one wide photograph, then hairline-ruled columns */
 .about {
   background-color: var(--color-paper);
+}
+.about .section-head p {
+  max-width: 58ch;
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+.about-photo { margin: 0 0 var(--flow-block); }
+.about-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 6;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  outline: var(--rule-hair) solid var(--color-rule);
+  outline-offset: -1px;
 }
 .group-title { margin-bottom: var(--flow-gap); font-size: var(--text-xl); }
 .principles-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--gap-columns);
+  align-items: stretch;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.slip {
-  padding-top: var(--space-md);
-  border-top: var(--rule-hair) solid var(--color-rule);
+.slip + .slip {
+  padding-left: var(--gap-columns);
+  border-left: var(--rule-hair) solid var(--color-rule);
 }
+.slip-icon { display: flex; margin-bottom: var(--space-md); }
 .slip h4 { margin-bottom: var(--space-xs); font-size: var(--text-title); }
 .slip p { color: var(--color-ink-2); font-size: var(--text-md); }
 
@@ -722,6 +737,12 @@ address { font-style: normal; }
   .hero-media { justify-self: start; width: 100%; max-width: 30rem; }
   .photo-card img { height: auto; aspect-ratio: 4 / 5; }
   .principles-list { grid-template-columns: minmax(0, 1fr); }
+  .slip + .slip {
+    padding-left: 0;
+    padding-top: var(--flow-gap);
+    border-left: 0;
+    border-top: var(--rule-hair) solid var(--color-rule);
+  }
   .carousel-track {
     grid-auto-columns: 100%;
     gap: var(--space-sm);

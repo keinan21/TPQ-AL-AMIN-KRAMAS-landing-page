@@ -9,6 +9,8 @@ import ujian from "../assets/program/ujian.jpg";
 import rebana from "../assets/program/rebana.jpg";
 import kaligrafi from "../assets/program/kaligrafi.jpg";
 import mujahadah from "../assets/program/mujahadah.jpg";
+import ruangBelajar from "../assets/photos/ruang-belajar.jpg";
+// ruang-belajar.jpg: Unsplash photo-1652958947028-d7237da021da (Slash Light), cropped to 2400x900.
 import bookOpenText from "@phosphor-icons/core/assets/regular/book-open-text.svg?raw";
 import sealCheck from "@phosphor-icons/core/assets/regular/seal-check.svg?raw";
 import musicNotes from "@phosphor-icons/core/assets/regular/music-notes.svg?raw";
@@ -160,16 +162,24 @@ const jsonLd = {
           <p>{site.tentang.paragraf}</p>
         </header>
 
+        <figure class="about-photo">
+          <Image
+            src={ruangBelajar}
+            alt=""
+            widths={[480, 720, 960, 1200, 1440]}
+            sizes="(max-width: 60rem) 92vw, calc(100vw - 128px)"
+            loading="lazy"
+          />
+        </figure>
+
         <div class="principles">
           <h3 class="group-title">{site.tentang.prinsipJudul}</h3>
           <ul class="principles-list">
             {
               site.tentang.prinsip.map((item, i) => (
                 <li class="slip">
-                  <h4>
-                    <span class="icon" aria-hidden="true" set:html={icon(principleIcons[i])} />
-                    <span>{item.judul}</span>
-                  </h4>
+                  <span class="icon slip-icon" aria-hidden="true" set:html={icon(principleIcons[i])} />
+                  <h4>{item.judul}</h4>
                   <p>{item.isi}</p>
                 </li>
               ))
