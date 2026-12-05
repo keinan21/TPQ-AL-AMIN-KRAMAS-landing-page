@@ -115,13 +115,36 @@ address { font-style: normal; }
   z-index: var(--z-dropdown);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-xl);
-  padding: var(--space-xl) var(--gutter) calc(var(--space-lg) + env(safe-area-inset-bottom));
+  justify-content: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg) var(--gutter) calc(var(--space-lg) + env(safe-area-inset-bottom));
   overflow-y: auto;
   overscroll-behavior: contain;
   background-color: var(--color-paper);
   color: var(--color-ink);
+}
+.panel-ornament {
+  position: absolute;
+  top: 50%;
+  right: calc(var(--gutter) - 48px);
+  width: 230px;
+  aspect-ratio: 1;
+  color: var(--color-ink);
+  opacity: 0.08;
+  pointer-events: none;
+}
+.panel-foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: auto;
+}
+.panel-alamat {
+  margin: 0;
+  max-width: 30ch;
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--color-muted);
 }
 .panel-list {
   display: flex;
@@ -777,8 +800,11 @@ address { font-style: normal; }
   .program-ornament { display: none; }
 }
 @media (max-width: 60rem) {
-  html:has(.nav-menu[open]),
-  body:has(.nav-menu[open]) { overflow: hidden; }
+  .panel-list,
+  .panel-foot { max-width: 40rem; }
+  /* The sheet is fixed; lock the page without breaking the sticky bar */
+  html.nav-open body { position: fixed; inset-inline: 0; width: 100%; }
+  html.nav-open .nav { position: fixed; inset: 0 0 auto 0; }
   .nav-inner { grid-template-columns: minmax(0, 1fr) auto; }
   .nav-desktop,
   .nav-cta { display: none; }

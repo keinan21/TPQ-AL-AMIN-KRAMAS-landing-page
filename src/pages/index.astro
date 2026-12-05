@@ -96,6 +96,12 @@ const jsonLd = {
           <span class="menu-close">{site.nav.tutup}</span>
         </summary>
         <div class="nav-panel">
+          <div class="ornament panel-ornament" aria-hidden="true">
+            <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="miter">
+              <path d="M100 4 L126 37.3 L167.9 32.1 L162.7 74 L196 100 L162.7 126 L167.9 167.9 L126 162.7 L100 196 L74 162.7 L32.1 167.9 L37.3 126 L4 100 L37.3 74 L32.1 32.1 L74 37.3 Z" />
+              <circle cx="100" cy="100" r="46" />
+            </svg>
+          </div>
           <ul class="panel-list">
             {
               site.nav.links.map((link) => (
@@ -105,7 +111,14 @@ const jsonLd = {
               ))
             }
           </ul>
-          <a class="btn btn--primary btn--small panel-cta" href={site.nav.aksi.href}>{site.nav.aksi.label}</a>
+          <div class="panel-foot">
+            <p class="panel-alamat">
+              {site.situs.alamat.baris1}<br />
+              {site.situs.alamat.baris2}<br />
+              {site.situs.alamat.baris3}
+            </p>
+            <a class="btn btn--primary btn--small panel-cta" href={site.nav.aksi.href}>{site.nav.aksi.label}</a>
+          </div>
         </div>
       </details>
     </div>
@@ -464,11 +477,42 @@ const jsonLd = {
       const setPageInert = (on) => {
         for (const el of page) if (el instanceof HTMLElement) el.toggleAttribute("inert", on);
       };
+      let lockedY = 0;
+      let jumpTo = null;
+      const lock = () => {
+        lockedY = window.scrollY;
+        document.body.style.top = `-${lockedY}px`;
+        document.documentElement.classList.add("nav-open");
+      };
+      const unlock = () => {
+        document.documentElement.classList.remove("nav-open");
+        document.body.style.top = "";
+        window.scrollTo(0, lockedY);
+        if (jumpTo) {
+          const target = document.querySelector(jumpTo);
+          const hash = jumpTo;
+          jumpTo = null;
+          requestAnimationFrame(() => {
+            target?.scrollIntoView();
+            history.replaceState(null, "", hash);
+          });
+        }
+      };
       menu.addEventListener("click", (event) => {
         const target = event.target;
-        if (target instanceof Element && target.closest("a")) menu.open = false;
+        const link = target instanceof Element ? target.closest("a") : null;
+        if (!link) return;
+        const href = link.getAttribute("href");
+        if (href && href.startsWith("#")) {
+          event.preventDefault();
+          jumpTo = href;
+        }
+        menu.open = false;
       });
-      menu.addEventListener("toggle", () => setPageInert(menu.open));
+      menu.addEventListener("toggle", () => {
+        setPageInert(menu.open);
+        if (menu.open) lock(); else unlock();
+      });
       document.addEventListener("keydown", (event) => {
         if (event.key === "Escape" && menu.open) {
           menu.open = false;
